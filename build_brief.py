@@ -20,11 +20,18 @@ import learn
 from util import IST, clean_text, full_text, has, run_with_timeout
 
 try:                      # market prices; the page still builds without it
+    import tempfile
     import yfinance as yf
+    try:
+        yf.set_tz_cache_location(tempfile.mkdtemp())   # a fresh cache folder per run avoids lock clashes
+    except Exception:
+        pass
 except ImportError:
     yf = None
 
-UA = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)'}
+UA = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36',
+      'Accept': 'application/rss+xml, application/atom+xml, application/xml, text/xml, */*;q=0.8',
+      'Accept-Language': 'en-US,en;q=0.9'}
 OUT_DIR = os.environ.get('OUT_DIR', 'site')
 
 
@@ -79,14 +86,17 @@ def fetch_feed(item):
     return name, articles, err
 
 
-def fetch_all_articles(failed):
-    with ThreadPoolExecutor(max_workers=len(C.FEEDS)) as pool:
-        results = list(pool.map(fetch_feed, C.FEEDS.items()))
-    cutoff = datetime.now(timezone.utc) - timedelta(hours=C.MAX_AGE_HOURS)
+def fetch_all_articles(failed, opt_failed=None):
+    """Core feeds that fail go to `failed`; optional feeds that fail go to `opt_failed` (shown quietly in the footer)."""
+    feeds = {**C.FEEDS, **C.FEEDS_OPTIONAL}
+    with ThreadPoolExecutor(max_workers=min(len(feeds), 16)) as pool:
+        results = list(pool.map(fetch_feed, feeds.items()))
+    now_utc = datetime.now(timezone.utc)
     articles = []
-    for _, items, err in results:
+    for name, items, err in results:
         if err:
-            failed.append(err)
+            (opt_failed if name in C.FEEDS_OPTIONAL and opt_failed is not None else failed).append(err)
+        cutoff = now_utc - timedelta(hours=C.SOURCE_MAX_AGE_HOURS.get(name, C.MAX_AGE_HOURS))
         for a in items:
             if a['published'] and a['published'] < cutoff:
                 continue
@@ -119,10 +129,14 @@ def classify(a):
     head, full = a['headline'].lower(), full_text(a)
     if a['source'] == 'RBI press releases':      # a regulator release is policy news whatever its wording
         return 'Central Banks & Policy', None, 'head'
+    if a['source'] in C.SOURCE_DESK_FIRST:          # opinion and explainer sources keep their own desk
+        return C.SOURCE_DESK_FIRST[a['source']], None, 'source'
     for rule in C.DESK_RULES:                       # pass 1: headline only
         desk, deal_cat, words = rule[:3]
         if has(head, words):
             return desk, deal_cat, 'head'
+    if a['source'] in C.SOURCE_DESK_FALLBACK:       # topical sources: only when no finance rule matched
+        return C.SOURCE_DESK_FALLBACK[a['source']], None, 'source'
     for rule in C.DESK_RULES:                       # pass 2: headline + summary
         desk, deal_cat, words = rule[:3]
         if desk in C.SUMMARY_PASS_SKIP or len(rule) > 3:
@@ -237,7 +251,15 @@ def cluster(articles):
 # ---------------------------------------------------------------- market prices
 def get_quote(symbol):
     """Returns (last, day %, as-of date, 1-week %, year-to-date %, 52-week high, 52-week low)."""
-    hist = yf.Ticker(symbol).history(period='1y')
+    hist = None
+    for attempt in range(3):                        # yfinance's local cache can say "database is locked" under threads
+        try:
+            hist = yf.Ticker(symbol).history(period='1y')
+            break
+        except Exception as err:                    # noqa: BLE001
+            if 'locked' not in str(err).lower() or attempt == 2:
+                raise
+            time.sleep(0.6 * (attempt + 1))
     closes = hist['Close'].dropna()
     if len(closes) < 2:
         raise ValueError('not enough data')
@@ -296,7 +318,7 @@ def select_front(stories):
         d.sort(key=lambda s: (s['importance'], s['published'] or FAR_PAST), reverse=True)
 
     eligible = [s for s in stories
-                if s['how'] == 'head' and not s['desk'].startswith('Trading Ideas')
+                if s['how'] == 'head' and not s['desk'].startswith('Trading Ideas') and s['desk'] not in C.NON_LEAD_DESKS
                 and not has(s['headline'].lower(), NOISE_HEADLINES)]
     ranked = sorted(eligible, key=lambda s: (prominence(s) - (1 if has(s['headline'].lower(), C.PROMO_WORDS) else 0),
                                              s['published'] or FAR_PAST), reverse=True)
@@ -351,7 +373,8 @@ def main():
     now = datetime.now(IST)
     failed = []
     log('fetching news feeds')
-    articles = [enrich(a) for a in fetch_all_articles(failed)]
+    opt_failed = []
+    articles = [enrich(a) for a in fetch_all_articles(failed, opt_failed)]
     ms = fetch_money_stuff(failed)
     articles = [a for a in articles
                 if not (a['how'] == 'default' and not has(full_text(a), C.MARKET_WORDS))]
@@ -377,6 +400,7 @@ def main():
     extras['concall'] = learn.load_concall(now.date())
     extras['ai_state'] = gem.state()
     extras['feeds_failed'] = len(failed)
+    extras['optional_failed'] = opt_failed
     log('AI layer done; updating deal log and rendering page')
     extras['deal_log'], added = deals.update(stories, extras, now)
 

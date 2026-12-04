@@ -1,7 +1,7 @@
 """Turns the data into one newspaper-style HTML page (no external fonts, scripts or images)."""
 import html
 import re
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 import config as C
 from util import IST, has
@@ -123,6 +123,39 @@ padding:0 4px;margin:0 3px 2px 0;white-space:nowrap}
 #newed{display:none;position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--paper);
 padding:10px 18px;border-radius:22px;font:600 13px sans-serif;font-family:-apple-system,'Segoe UI',Roboto,sans-serif;cursor:pointer;z-index:20;
 box-shadow:0 4px 14px rgba(0,0,0,.3)}
+/* ---- colour layer ---- */
+.mast{border-bottom:0;padding-bottom:12px;background:linear-gradient(180deg,color-mix(in srgb,var(--accent) 9%,transparent),transparent)}
+.mast::after{content:'';display:block;height:5px;margin-top:12px;border-radius:3px;
+background:linear-gradient(90deg,#be123c,#d97706,#15803d,#0d9488,#1d4ed8,#7c3aed,#db2777)}
+.ticker>span{background:color-mix(in srgb,var(--ink) 6%,transparent);padding:3px 11px;border-radius:12px}
+nav a{padding:3px 11px;border-radius:12px;color:var(--n,var(--ink));background:color-mix(in srgb,var(--n,var(--ink)) 10%,transparent)}
+nav a:nth-child(7n+1){--n:#be123c}nav a:nth-child(7n+2){--n:#1d4ed8}nav a:nth-child(7n+3){--n:#d97706}
+nav a:nth-child(7n+4){--n:#0d9488}nav a:nth-child(7n+5){--n:#7c3aed}nav a:nth-child(7n+6){--n:#15803d}nav a:nth-child(7n){--n:#db2777}
+.kicker{display:inline-block;color:var(--c,var(--accent));background:color-mix(in srgb,var(--c,var(--accent)) 13%,transparent);
+padding:2px 10px;border-radius:999px;letter-spacing:.08em}
+.item{border-left:4px solid var(--c,var(--rule));padding-left:12px}
+.briefs li{border-left:3px solid var(--c,var(--rule));padding-left:10px}
+.briefs li .sum{font-size:14px;margin:3px 0 2px;line-height:1.4}
+.desk .label{color:var(--c,var(--ink));border-top:3px solid var(--c,var(--ink))}
+summary.sec{border-top:4px solid var(--sc,var(--ink));color:color-mix(in srgb,var(--sc,var(--ink)) 78%,var(--ink));
+background:linear-gradient(90deg,color-mix(in srgb,var(--sc,var(--ink)) 14%,transparent),transparent 70%);padding:9px 12px;border-radius:2px}
+.chip{background:color-mix(in srgb,var(--c,var(--chipfg)) 14%,transparent);color:var(--c,var(--chipfg))}
+.dealcard{border-left-color:var(--c,var(--accent))}
+.top5{border-color:var(--accent);background:linear-gradient(135deg,color-mix(in srgb,var(--accent) 10%,var(--card)),var(--card));border-radius:6px}
+.top5 ol{list-style:none;counter-reset:t;padding:0}
+.top5 li{counter-increment:t;padding:7px 0 7px 36px;position:relative}
+.top5 li::before{content:counter(t);position:absolute;left:0;top:7px;width:25px;height:25px;border-radius:50%;background:var(--accent);
+color:#fff;font:700 13px sans-serif;text-align:center;line-height:25px}
+.top5 li:nth-child(1)::before{background:#be123c}.top5 li:nth-child(2)::before{background:#d97706}
+.top5 li:nth-child(3)::before{background:#15803d}.top5 li:nth-child(4)::before{background:#1d4ed8}.top5 li:nth-child(5)::before{background:#7c3aed}
+.tile.up{background:color-mix(in srgb,var(--up) calc(8% + var(--i,0)*42%),var(--card))}
+.tile.down{background:color-mix(in srgb,var(--down) calc(8% + var(--i,0)*42%),var(--card))}
+.lesson{border:1px solid color-mix(in srgb,#0d9488 45%,var(--rule));border-radius:10px;padding:6px 20px 14px;
+background:linear-gradient(135deg,color-mix(in srgb,#0d9488 16%,var(--card)),var(--card));margin:6px 0 10px}
+.lesson h3{font-size:24px;margin:10px 0 6px}.lesson p{margin:6px 0;font-size:16px}
+@media (prefers-color-scheme:dark){nav a{color:color-mix(in srgb,var(--n,var(--ink)) 50%,white)}}
+.lesson b{font-family:-apple-system,'Segoe UI',Roboto,sans-serif;font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:#0d9488}
+@media (prefers-color-scheme:dark){.lesson b{color:#5eead4}}
 """
 
 SCRIPT = """
@@ -225,11 +258,15 @@ def pct(v):
     return f'{v:+.2f}%'
 
 
+def yield_bps(last, change):
+    return (last - last / (1 + change / 100)) * 100
+
+
 def chg(name, last, change):
     """Yields move in basis points (1 bp = 0.01 percentage point); everything else in percent."""
     if name in C.YIELD_NAMES and change is not None:
-        prev = last / (1 + change / 100)
-        return f'{(last - prev) * 100:+.0f} bps'
+        bps = yield_bps(last, change)
+        return 'flat' if abs(bps) < 0.5 else f'{bps:+.0f} bps'
     return pct(change)
 
 
@@ -247,6 +284,26 @@ def lagging(tables):
             continue
         mode = max(set(dates), key=dates.count)
         out |= {r[0] for r in rows if r[3] != mode and r[3] != 'live'}
+    return out
+
+
+def behind_expected(tables):
+    """Indices whose last close is older than the previous weekday (a holiday, or a data lag). Label only: never hidden."""
+    today = datetime.now(IST).date()
+    exp = today - timedelta(days=1)
+    while exp.weekday() >= 5:
+        exp -= timedelta(days=1)
+    out = set()
+    for region in C.GLOBAL_INDICES:
+        for r in tables.get('Region: ' + region) or []:
+            try:
+                d = datetime.strptime(f'{r[3]} {today.year}', '%d %b %Y').date()
+                if d > today:
+                    d = d.replace(year=d.year - 1)
+            except ValueError:
+                continue
+            if d < exp:
+                out.add(r[0])
     return out
 
 
@@ -278,7 +335,22 @@ def link(s, cls=''):
     return f'<a{c} href="{esc(safe(s["url"]))}" target="_blank" rel="noopener">{esc(s["headline"])}</a>'
 
 
+def dk(desk):
+    """CSS class carrying a desk's colour."""
+    return 'dk-' + re.sub(r'[^a-z0-9]+', '-', desk.lower()).strip('-')
+
+
+def desk_css():
+    light = ''.join(f'.{dk(d)}{{--c:{h}}}' for d, h in C.DESK_COLORS.items())
+    dark = ''.join(f'.{dk(d)}{{--c:color-mix(in srgb,{h} 62%,white)}}' for d, h in C.DESK_COLORS.items())
+    return light + '@media (prefers-color-scheme:dark){' + dark + '}'
+
+
 def tier_of(s):
+    if s['desk'].startswith('Ideas'):
+        return 'Opinion'
+    if s['desk'].startswith('Learn'):
+        return 'Explainer'
     if s['desk'].startswith('Trading Ideas'):
         return 'Low priority'
     if s['desk'].startswith('Finance Logic'):
@@ -323,6 +395,12 @@ def summary_text(s, ai_text, limit):
     return text if len(text) <= limit else text[:limit].rsplit(' ', 1)[0] + '…'
 
 
+def story_text(s, extras, limit_ai=600, limit_feed=320):
+    """(text, is_ai): the article-based summary if there is one, else the AI paragraph, else the feed summary."""
+    ai_text = extras['summaries'].get(s['id']) or extras.get('synopsis', {}).get(s['id'])
+    return summary_text(s, ai_text, limit_ai if ai_text else limit_feed), bool(ai_text)
+
+
 def chips(s):
     return ('<div class="chips">' + ''.join(f'<span class="chip">{esc(c)}</span>' for c in s['concepts']) + '</div>'
             if s['concepts'] else '')
@@ -361,9 +439,8 @@ def deal_card(card):
 
 # ---------------------------------------------------------------- story blocks
 def lead_html(s, extras):
-    ai_text = extras['summaries'].get(s['id'])
-    text = summary_text(s, ai_text, 600)
-    return (f'<article><div class="kicker">{esc(s["desk"])}</div>'
+    text, ai_text = story_text(s, extras, 700)
+    return (f'<article class="{dk(s["desk"])}"><div class="kicker">{esc(s["desk"])}</div>'
             f'<h2 class="lead-hl">{link(s)}</h2>'
             + (f'<p class="dek">{esc(text)}{"<span class=ai>AI summary</span>" if ai_text else ""}</p>' if text else '')
             + f'<div class="meta">{meta_line(s)}{save_btn(s)}</div>{deal_card(extras["deals"].get(s["id"]))}'
@@ -371,17 +448,18 @@ def lead_html(s, extras):
 
 
 def item_html(s, extras, stage=False, kicker=True):
-    ai_text = extras['summaries'].get(s['id'])
-    text = summary_text(s, ai_text, 230)
-    return (f'<div class="item">' + (f'<div class="kicker">{esc(s["desk"])}</div>' if kicker else '')
+    text, ai_text = story_text(s, extras)
+    return (f'<div class="item {dk(s["desk"])}">' + (f'<div class="kicker">{esc(s["desk"])}</div>' if kicker else '')
             + f'<h3>{link(s)}</h3>'
             + (f'<p class="sum">{esc(text)}{"<span class=ai>AI</span>" if ai_text else ""}</p>' if text else '')
             + f'<div class="meta">{meta_line(s, stage)}{save_btn(s)}</div>'
             + deal_card(extras['deals'].get(s['id'])) + why_line(s, extras) + also_line(s) + '</div>')
 
 
-def brief_li(s, stage=False):
-    return f'<li>{link(s, "t")}<div class="meta">{meta_line(s, stage)}{save_btn(s)}</div></li>'
+def brief_li(s, stage=False, extras=None):
+    text, ai_text = story_text(s, extras, 520, 240) if extras else ('', False)
+    para = f'<p class="sum">{esc(text)}{"<span class=ai>AI</span>" if ai_text else ""}</p>' if text else ''
+    return f'<li class="{dk(s["desk"])}">{link(s, "t")}{para}<div class="meta">{meta_line(s, stage)}{save_btn(s)}</div></li>'
 
 
 def desk_html(title, stories, extras, cap, stage=False):
@@ -393,12 +471,17 @@ def desk_html(title, stories, extras, cap, stage=False):
     rest = [s for s in stories if s['id'] not in full_ids]
     body = ''.join(item_html(s, extras, stage, kicker=False) for s in full)
     if rest:
-        body += '<ul class="briefs">' + ''.join(brief_li(s, stage) for s in rest) + '</ul>'
-    return f'<div class="desk"><div class="label">{esc(title)}</div>{body}</div>'
+        body += '<ul class="briefs">' + ''.join(brief_li(s, stage, extras) for s in rest) + '</ul>'
+    return f'<div class="desk {dk(title)}"><div class="label">{esc(title)}</div>{body}</div>'
+
+
+BLOCK_COLORS = {'markets': '#1d4ed8', 'deals': '#be123c', 'companies': '#0369a1', 'concall': '#0f766e', 'private': '#7c3aed',
+                'logic': '#0d9488', 'policy': '#1e40af', 'wide': '#6d28d9', 'learn': '#0d9488', 'study': '#db2777'}
 
 
 def block(id_, title, inner):
-    return f'<details class="blk" id="{id_}" open><summary class="sec">{esc(title)}</summary>{inner}</details>'
+    return (f'<details class="blk" id="{id_}" open style="--sc:{BLOCK_COLORS.get(id_, "var(--ink)")}">'
+            f'<summary class="sec">{esc(title)}</summary>{inner}</details>')
 
 
 # ---------------------------------------------------------------- tables
@@ -411,6 +494,7 @@ def pct_cell(v):
 def index_board(tables):
     today = datetime.now(IST).date()
     behind = lagging(tables)
+    late = behind_expected(tables)
     rows = ''
     for region, members in C.GLOBAL_INDICES.items():
         data = tables.get('Region: ' + region)
@@ -420,7 +504,7 @@ def index_board(tables):
         rows += f'<tr class="region"><td colspan="6">{esc(region)}</td></tr>'
         for name, last, day, asof, week, ytd, *_ in sorted(data, key=lambda r: order.index(r[0])):
             label, cls = asof_label(asof, today)
-            if name in behind and not cls:
+            if (name in behind or name in late) and not cls:
                 label, cls = f'{asof} · behind', 'stale'
             rows += (f'<tr><td>{esc(name)}</td><td class="num">{last:,.2f}</td>{pct_cell(day)}{pct_cell(week)}'
                      f'{pct_cell(ytd)}<td class="day {cls}">{esc(label)}</td></tr>')
@@ -451,7 +535,7 @@ def quote_table(title, rows):
 def sector_heat(rows):
     if not rows:
         return ''
-    tiles = ''.join(f'<div class="tile {updown(r[2])}"><span>{esc(r[0])}</span><b>{r[2]:+.2f}%</b></div>'
+    tiles = ''.join(f'<div class="tile {updown(r[2])}" style="--i:{min(abs(r[2]) / 2.5, 1):.2f}"><span>{esc(r[0])}</span><b>{r[2]:+.2f}%</b></div>'
                     for r in sorted(rows, key=lambda r: r[2], reverse=True))
     return f'<div class="label">Sector heat map</div><div class="tiles">{tiles}</div>'
 
@@ -653,7 +737,7 @@ def top5_html(plan, tables, stories):
             bits.append((abs(r[2]), f'{label} {pct(r[2])} to {fmtv.format(r[1])}'))
     y = find_quote(tables, 'US 10Y yield (%)')
     if y:
-        bps = float(chg('US 10Y yield (%)', y[1], y[2]).split()[0])
+        bps = yield_bps(y[1], y[2])
         if abs(bps) >= 5:
             bits.append((99, f'US 10Y yield {y[1]:.2f}% ({bps:+.0f} bps)'))
     bits = [t for _, t in sorted(bits, reverse=True)[:3]]
@@ -694,7 +778,7 @@ def data_quality_html(tables, plan, extras, failed_n):
             if asof_label(r[3], today)[1] == 'stale':
                 stale += 1
     conflicts = len(plan.get('conflicts') or [])
-    behind = len(lagging(tables))
+    behind = len(lagging(tables) | behind_expected(tables))
     stale += behind
     if expected and loaded >= 0.9 * expected and stale == 0 and failed_n <= 2:
         grade = 'Good'
@@ -900,6 +984,21 @@ def deep_read_html(plan, extras, today_iso):
             '</ol><p class="note">Your thesis and notes are saved in this browser only.</p>')
 
 
+def learn_html(extras, today, desk_fn):
+    name, definition, example, angle = C.LESSON_BANK[today.toordinal() % len(C.LESSON_BANK)]
+    out = (f'<div class="lesson"><div class="label" style="border:0;margin:10px 0 0">Concept of the day</div><h3>{esc(name)}</h3>'
+           f'<p>{esc(definition)}</p><p><b>Worked example</b><br>{esc(example)}</p>'
+           f'<p><b>Why it matters for PE and IB</b><br>{esc(angle)}</p></div>')
+    explainers = desk_fn('Learn: Concepts & Explainers', 6)
+    ideas = desk_fn('Ideas & Opinion', 5)
+    if explainers or ideas:
+        out += '<div class="cols">' + explainers + ideas + '</div>'
+    else:
+        out += ('<p class="note">Explainer and opinion sources did not load this time. The concept above comes from the built-in '
+                'lesson bank, which rotates daily.</p>')
+    return out
+
+
 # ---------------------------------------------------------------- page
 def build_page(stories, plan, tables, extras, failed, notes, now, debug=''):
     today = now.date()
@@ -967,6 +1066,10 @@ def build_page(stories, plan, tables, extras, failed, notes, now, debug=''):
     concall = block('concall', 'Management & concall watch', concall_html(extras, roundups))
     private = block('private', 'Private markets intelligence', insights_html(extras.get('insights'), extras))
     logic = block('logic', 'Finance logic & market structure', logic_html(extras, by_desk, shown))
+    learn = block('learn', 'Learn something new', learn_html(extras, today, desk))
+    wide = block('wide', 'The wider lens: technology, world, industries, money', '<div class="cols">' + ''.join(
+        desk(n) for n in ('Technology & Science', 'Global Economy & Geopolitics', 'Sectors & Industries',
+                          'Wealth & Personal Finance')) + '</div>')
     study = block('study', 'Study desk', study_html(stories, plan, extras) + deep_read_html(plan, extras, now.strftime('%Y-%m-%d')))
     low = by_desk.get('Trading Ideas (low priority)', [])[:5]
     low_html = ''
@@ -981,10 +1084,13 @@ def build_page(stories, plan, tables, extras, failed, notes, now, debug=''):
              'Bloomberg Opinion; Low priority = technical scanners and stock tips.</p>')
     if failed:
         foot += f'<p class="note"><b>Did not load:</b> {esc("; ".join(failed))}</p>'
+    if extras.get('optional_failed'):
+        foot += (f'<p class="note">Optional sources that did not load ({len(extras["optional_failed"])}): '
+                 f'{esc("; ".join(extras["optional_failed"]))}</p>')
     if debug:
         foot += '<!-- ' + esc(debug).replace('--', '- -') + ' -->'
 
-    body = front_html + markets + deals + companies + concall + private + logic + policy + study + low_html
+    body = front_html + learn + markets + deals + companies + concall + private + logic + wide + policy + study + low_html
     prose = re.sub(r'<table.*?</table>|<details class="more">.*?</details>|<details id="(?:markets|study)".*?</details>',
                    ' ', body, flags=re.S)
     words = len(re.sub(r'<[^>]+>', ' ', prose).split())
@@ -996,8 +1102,8 @@ def build_page(stories, plan, tables, extras, failed, notes, now, debug=''):
         f'<span>{esc(date_long)} · about {minutes} min read</span><span><span class="live"></span>'
         f'<span id="upd">updated {now.strftime("%H:%M")} IST</span></span>'
         '</div><h1>The Morning Brief</h1><div class="sub">Markets · Deals · Companies · Policy</div></header>')
-    nav = ('<nav><a href="#front">Front page</a><a href="#markets">Markets</a><a href="#deals">Deals</a>'
-           '<a href="#companies">Companies</a><a href="#concall">Concalls</a><a href="#private">Private markets</a><a href="#logic">Finance logic</a><a href="#policy">Policy &amp; world</a><a href="#study">Study</a></nav>')
+    nav = ('<nav><a href="#front">Front page</a><a href="#learn">Learn</a><a href="#markets">Markets</a><a href="#deals">Deals</a>'
+           '<a href="#companies">Companies</a><a href="#concall">Concalls</a><a href="#private">Private markets</a><a href="#logic">Finance logic</a><a href="#wide">Wider lens</a><a href="#policy">Policy &amp; world</a><a href="#study">Study</a></nav>')
     saved = ('<details id="saved"><summary>Saved for later (<span id="savedn">0</span>)</summary><ul id="savedlist"></ul>'
              '<p class="note">Saved on this device only.</p></details>')
 
@@ -1007,7 +1113,7 @@ def build_page(stories, plan, tables, extras, failed, notes, now, debug=''):
         '<meta name="viewport" content="width=device-width,initial-scale=1">'
         '<meta name="robots" content="noindex,nofollow">'
         '<meta name="theme-color" content="#161513"><title>The Morning Brief</title>'
-        f'<style>{CSS}</style></head><body data-built="{now.isoformat()}"><div class="wrap">'
+        f'<style>{CSS}{desk_css()}</style></head><body data-built="{now.isoformat()}"><div class="wrap">'
         + masthead + ticker_html(tables) + data_quality_html(tables, plan, extras, extras.get('feeds_failed', len(failed))) + nav + saved + body + foot
         + '</div><div id="newed" onclick="location.reload()">New edition available. Tap to load.</div>'
         f'<script>{script}</script></body></html>'

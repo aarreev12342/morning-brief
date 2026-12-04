@@ -9,16 +9,65 @@ FEEDS = {
     'ET Top Stories': 'https://economictimes.indiatimes.com/rssfeedstopstories.cms',
     'Mint Markets': 'https://www.livemint.com/rss/markets',
     'Mint Companies': 'https://www.livemint.com/rss/companies',
-    'Business Standard Markets': 'https://www.business-standard.com/rss/markets-106.rss',
     'Inc42': 'https://inc42.com/feed/',
     # Added for stock news. Not yet verified: if one is wrong it shows under "Did not load".
     'ET Stocks': 'https://economictimes.indiatimes.com/markets/stocks/rssfeeds/2146842.cms',
-    'Business Standard Companies': 'https://www.business-standard.com/rss/companies-101.rss',
     'BusinessLine Markets': 'https://www.thehindubusinessline.com/markets/stock-markets/feeder/default.rss',
     # Primary sources (regulators). Unverified addresses: if one is wrong or blocks bots it shows under "Did not load".
     'RBI press releases': 'https://www.rbi.org.in/pressreleases_rss.xml',
     'SEBI releases': 'https://www.sebi.gov.in/sebirss.xml',
 }
+
+# Optional sources widen the range (opinion, explainers, technology, world economy, sectors, wealth).
+# All addresses are UNVERIFIED. A failing optional source never lowers the data-quality grade; it is listed quietly in the footer.
+FEEDS_OPTIONAL = {
+    'Business Standard Markets': 'https://www.business-standard.com/rss/markets-106.rss',      # returned HTTP 403 to the build
+    'Business Standard Companies': 'https://www.business-standard.com/rss/companies-101.rss',  # returned HTTP 403 to the build
+    'Damodaran': 'https://aswathdamodaran.blogspot.com/feeds/posts/default',
+    'Farnam Street': 'https://fs.blog/feed/',
+    'Planet Money': 'https://feeds.npr.org/510289/podcast.xml',
+    'Marginal Revolution': 'https://marginalrevolution.com/feed',
+    'Project Syndicate': 'https://www.project-syndicate.org/rss',
+    'Mint Opinion': 'https://www.livemint.com/rss/opinion',
+    'ET Opinion': 'https://economictimes.indiatimes.com/opinion/rssfeeds/897228639.cms',
+    'BusinessLine Opinion': 'https://www.thehindubusinessline.com/opinion/feeder/default.rss',
+    'BBC Business': 'https://feeds.bbci.co.uk/news/business/rss.xml',
+    'Guardian Business': 'https://www.theguardian.com/business/rss',
+    'Economist Finance': 'https://www.economist.com/finance-and-economics/rss.xml',
+    'BBC Technology': 'https://feeds.bbci.co.uk/news/technology/rss.xml',
+    'BBC Science': 'https://feeds.bbci.co.uk/news/science_and_environment/rss.xml',
+    'Mint Technology': 'https://www.livemint.com/rss/technology',
+    'ET Tech': 'https://economictimes.indiatimes.com/tech/rssfeeds/13357270.cms',
+    'BusinessLine Info-tech': 'https://www.thehindubusinessline.com/info-tech/feeder/default.rss',
+    'Mint Industry': 'https://www.livemint.com/rss/industry',
+    'ET Industry': 'https://economictimes.indiatimes.com/industry/rssfeeds/13352306.cms',
+    'Mint Money': 'https://www.livemint.com/rss/money',
+    'ET Wealth': 'https://economictimes.indiatimes.com/wealth/rssfeeds/837555174.cms',
+    'ET Economy': 'https://economictimes.indiatimes.com/news/economy/rssfeeds/1373380680.cms',
+    'BusinessLine Economy': 'https://www.thehindubusinessline.com/economy/feeder/default.rss',
+}
+# Opinion and explainer sources go straight to their desk whatever the topic.
+SOURCE_DESK_FIRST = {
+    'Damodaran': 'Learn: Concepts & Explainers', 'Farnam Street': 'Learn: Concepts & Explainers',
+    'Planet Money': 'Learn: Concepts & Explainers',
+    'Marginal Revolution': 'Ideas & Opinion', 'Project Syndicate': 'Ideas & Opinion', 'Mint Opinion': 'Ideas & Opinion',
+    'ET Opinion': 'Ideas & Opinion', 'BusinessLine Opinion': 'Ideas & Opinion',
+}
+# Topical sources: used only when no finance rule matched the headline (so a deal stays a deal).
+SOURCE_DESK_FALLBACK = {
+    'BBC Business': 'Global Economy & Geopolitics', 'Guardian Business': 'Global Economy & Geopolitics',
+    'Economist Finance': 'Global Economy & Geopolitics',
+    'BBC Technology': 'Technology & Science', 'BBC Science': 'Technology & Science', 'Mint Technology': 'Technology & Science',
+    'ET Tech': 'Technology & Science', 'BusinessLine Info-tech': 'Technology & Science',
+    'Mint Industry': 'Sectors & Industries', 'ET Industry': 'Sectors & Industries',
+    'Mint Money': 'Wealth & Personal Finance', 'ET Wealth': 'Wealth & Personal Finance',
+    'ET Economy': 'Macro Indicators', 'BusinessLine Economy': 'Macro Indicators',
+}
+# Slow-moving sources are kept longer than the default 48 hours (hours).
+SOURCE_MAX_AGE_HOURS = {'Damodaran': 24 * 30, 'Farnam Street': 24 * 10, 'Planet Money': 24 * 8, 'Marginal Revolution': 72,
+                        'Project Syndicate': 96, 'Economist Finance': 72}
+NON_LEAD_DESKS = {'Learn: Concepts & Explainers', 'Ideas & Opinion', 'Wealth & Personal Finance', 'Technology & Science',
+                  'Sectors & Industries', 'Global Economy & Geopolitics'}
 
 ITEMS_PER_SOURCE = 12      # newest N items taken from each feed
 MAX_AGE_HOURS = 48         # ignore anything older than this
@@ -27,7 +76,7 @@ MAX_PER_RADAR_CATEGORY = 6
 MAX_PER_DESK = 5
 DESK_CAPS = {'Market Pulse & Global Cues': 4}   # per-desk override of MAX_PER_DESK
 # Stock-news desks are decided by the headline only (summaries often mention 'upgrades' etc. in passing).
-SUMMARY_PASS_SKIP = {'Private Credit & Distressed Debt', 'Finance Logic & Market Structure', 'Companies & Earnings', 'Companies & Strategy', 'Broker Calls & Stock Movers', 'Corporate Actions',
+SUMMARY_PASS_SKIP = {'Learn: Concepts & Explainers', 'Technology & Science', 'Global Economy & Geopolitics', 'Sectors & Industries', 'Wealth & Personal Finance', 'Ideas & Opinion', 'Private Credit & Distressed Debt', 'Finance Logic & Market Structure', 'Companies & Earnings', 'Companies & Strategy', 'Broker Calls & Stock Movers', 'Corporate Actions',
                      'Trading Ideas (low priority)'}
 AI_MAX_STORIES = 4         # how many top stories get Gemini-written concepts
 GEMINI_MODEL = 'gemini-3.8-flash'   # change here if Google renames the model
@@ -112,6 +161,8 @@ DROP_HEADLINE_WORDS = ["here's how", 'banks open or closed', 'bank holiday', 'we
 # Headlines are checked first (more reliable); only if nothing matches does it look at the
 # longer summary text (and the Earnings desk is skipped in that second pass).
 DESK_RULES = [
+    ('Learn: Concepts & Explainers', None, ['explained', 'explainer', 'decoded', 'demystified', 'demystifying', 'primer',
+        'simple guide', 'in simple terms', '101', 'what is a', 'what is an', 'how does a', 'how do banks'], True),
     ('Market Pulse & Global Cues', None, ['global market today', 'asian stocks', 'global equities', 'results today',
         'q2 results today', 'q3 results today', 'q1 results today', 'q4 results today', "mutual funds' nifty",
         '& more'], True),
@@ -187,6 +238,22 @@ DESK_RULES = [
         'rbi', 'repo rate', 'monetary policy', 'fed', 'federal reserve', 'ecb',
         'interest rate', 'interest rates', 'rate cut', 'rate cuts', 'rate hike', 'rate hikes', 'liquidity', 'sebi',
         'regulatory', 'regulation', 'yield', 'yields', 'g-sec', '10-year']),
+    # Wider-lens desks: only reached when no finance rule above matched the headline.
+    ('Global Economy & Geopolitics', None, ['tariff', 'tariffs', 'trade war', 'trade deal', 'sanctions', 'opec', 'eurozone', 'ecb',
+        'bank of japan', 'boj', 'bank of england', 'imf', 'world bank', 'g20', 'g7', 'recession', 'geopolitical', 'ukraine',
+        'gaza', 'middle east', 'hormuz', 'china economy', 'chinese economy', 'us economy', 'jobs report', 'payrolls',
+        'shipping attacks', 'supply chain'], True),
+    ('Technology & Science', None, ['ai', 'artificial intelligence', 'openai', 'anthropic', 'nvidia', 'chip', 'chips',
+        'semiconductor', 'quantum', 'cybersecurity', 'robotics', 'data centre', 'data centres', 'data center', 'cloud',
+        'software', 'generative', 'llm', 'gpu', 'bitcoin', 'crypto', 'satellite', 'battery', 'drone', 'drones'], True),
+    ('Sectors & Industries', None, ['auto sales', 'car sales', 'two-wheeler', 'ev sales', 'electric vehicle', 'electric vehicles',
+        'airline', 'airlines', 'aviation', 'passenger traffic', 'railways', 'shipping', 'cement', 'steel prices',
+        'power demand', 'coal', 'solar', 'renewable', 'telecom tariff', 'smartphone', 'hospital', 'hospitals',
+        'real estate', 'housing sales', 'fmcg', 'retail sales', 'e-commerce', 'agriculture', 'monsoon', 'fertiliser',
+        'textile', 'defence', 'shipbuilding', 'sector outlook'], True),
+    ('Wealth & Personal Finance', None, ['mutual fund', 'mutual funds', 'sip', 'tax saving', 'income tax', 'itr', 'ppf', 'nps',
+        'fixed deposit', 'fd rates', 'home loan', 'credit card', 'health insurance', 'retirement', 'financial planning',
+        'epfo', 'pension', 'wealth', 'savings account'], True),
 ]
 DEFAULT_DESK = 'Market Pulse & Global Cues'
 
@@ -213,6 +280,12 @@ DESK_ORDER = [
     'Central Banks & Policy',
     'Macro Indicators',
     'Market Pulse & Global Cues',
+    'Learn: Concepts & Explainers',
+    'Technology & Science',
+    'Global Economy & Geopolitics',
+    'Sectors & Industries',
+    'Wealth & Personal Finance',
+    'Ideas & Opinion',
     'Trading Ideas (low priority)',
 ]
 DEAL_DESKS = DESK_ORDER[:5]
@@ -264,6 +337,12 @@ WHY_SPECIAL = [
 WHY_DEFAULT = ''   # no generic filler: if nothing specific applies, the line is simply not shown
 # Used when no keyword rule above matches: one question-led line per desk.
 WHY_BY_DESK = {
+    'Learn: Concepts & Explainers': 'Read this for the idea, not the news: ask what rule or mechanism it teaches and where else it applies.',
+    'Technology & Science': 'Technology shifts change which companies win: ask who gains pricing power, who is disrupted, and what it costs to compete.',
+    'Global Economy & Geopolitics': 'Global shocks reach India through oil, the dollar, capital flows and exports: trace which channel this one uses.',
+    'Sectors & Industries': 'Sector trends decide which companies grow: look at demand, pricing, capacity and who is gaining share.',
+    'Wealth & Personal Finance': 'Household money decisions drive flows into markets: see what changes for savers, borrowers or investors.',
+    'Ideas & Opinion': 'An argument, not a fact: note the claim, the evidence offered, and what would prove it wrong.',
     'IPOs & Block Deals': 'Check what is being sold (a fresh issue gives the company new money, an offer for sale does not), what the proceeds are used for, valuation versus listed peers, and listing risk.',
     'Companies & Strategy': 'A company decision that matters only if it changes revenue, costs or competitive position: ask how big it is relative to the business.',
     'PE Fundraising & Dry Powder': 'Shows how much capital is available to deploy and which investors are backing fund managers.',
@@ -446,6 +525,10 @@ PRIMARY_LINKS = [
 
 # Research-question templates used when Gemini is unavailable. {h} is the story headline.
 RESEARCH_BY_DESK = {
+    'Learn: Concepts & Explainers': 'From "{h}": what is the core idea, and can you apply it to one listed Indian company?',
+    'Technology & Science': 'In "{h}": which listed companies win or lose, and over what time frame?',
+    'Global Economy & Geopolitics': 'In "{h}": through which channel (oil, dollar, flows, exports) does this reach India?',
+    'Sectors & Industries': 'In "{h}": is demand, pricing or capacity driving this, and who is gaining share?',
     'Companies & Strategy': 'In "{h}": is this large enough to change revenue or costs, or is it mainly branding?',
     'IPOs & Block Deals': 'In "{h}": what is being sold (fresh issue or offer for sale), what will the money be used for, and how is it priced against listed peers?',
     'LBO, Growth & Secondary Buyouts': 'In "{h}": who is buying and selling, at what price, and what does it say about how investors value the company?',
@@ -467,6 +550,9 @@ DEAL_LOG_SHOW = 25
 # ---------- AI reliability ----------
 AI_RETRIES = 2               # extra tries (with a short pause) when Gemini answers 503/429/timeout
 AI_CACHE_TTL_HOURS = 24      # a good AI answer is reused for this long
+AI_SYNOPSIS_MAX = 48         # stories per run that get a newspaper-style paragraph (only new ones cost an API call)
+AI_SYNOPSIS_BATCH = 12       # stories per Gemini request
+SYNOPSIS_MIN_SOURCE_CHARS = 60   # skip stories whose feed summary is too thin to expand
 EARNINGS_CARDS = 3           # results stories that get the full earnings card (article text is read)
 
 
@@ -508,3 +594,167 @@ SECTOR_KEYWORDS = [
 EXIT_WORDS = ['exit', 'exits', 'exited', 'sells stake', 'offloads', 'offload', 'divests', 'divest', 'stake sale', 'sells']
 IPO_BOUND_WORDS = ['drhp', 'sebi nod', 'sebi approval', 'sebi approves', 'gets sebi', 'files for ipo', 'files ipo',
                    'plans ipo', 'ipo-bound', 'to launch ipo', 'ipo plans', 'ipo roadshow', 'circulated']
+
+
+# ---------- Desk colours (used for headings, borders and tags) ----------
+DESK_COLORS = {
+    'PE Fundraising & Dry Powder': '#b3261e', 'LBO, Growth & Secondary Buyouts': '#c2410c',
+    'M&A & Investment Banking': '#be123c', 'IPOs & Block Deals': '#d97706',
+    'Private Credit & Distressed Debt': '#7c3aed', 'Finance Logic & Market Structure': '#0f766e',
+    'Companies & Earnings': '#1d4ed8', 'Companies & Strategy': '#0369a1', 'Broker Calls & Stock Movers': '#4f46e5',
+    'Corporate Actions': '#a21caf', 'Central Banks & Policy': '#1e40af', 'Macro Indicators': '#047857',
+    'Market Pulse & Global Cues': '#475569', 'Learn: Concepts & Explainers': '#0d9488',
+    'Technology & Science': '#6d28d9', 'Global Economy & Geopolitics': '#b45309', 'Sectors & Industries': '#15803d',
+    'Wealth & Personal Finance': '#db2777', 'Ideas & Opinion': '#9a3412', 'Trading Ideas (low priority)': '#64748b',
+}
+
+
+# ---------- More concepts, shown as chips and in "Terms in today's news" (keywords, meaning) ----------
+CONCEPTS.update({
+    'CCPS': (['ccps', 'compulsorily convertible preference'], 'Compulsorily convertible preference shares: shares that rank ahead of ordinary shares until they convert into equity on a fixed date or price. Investors use them to fix the entry price and keep some downside protection.'),
+    'preferential allotment': (['preferential allotment', 'preferential issue', 'warrants'], 'New shares or warrants issued to a chosen investor, often a promoter, at a pre-agreed price instead of to the public.'),
+    'yield curve': (['yield curve', 'inversion', 'inverted'], 'A chart of bond yields across maturities. When short-term yields rise above long-term yields (an inversion), markets often read it as a sign of slower growth ahead.'),
+    'duration': (['duration'], 'How sensitive a bond\'s price is to interest rates. A bond with duration 5 loses roughly 5% of its price if yields rise by 1 percentage point.'),
+    'carry trade': (['carry trade'], 'Borrowing in a low-interest currency to invest in a higher-yielding one. It works until the currencies move against the trade, which can force sudden unwinding.'),
+    'basis points': (['bps', 'basis points', 'basis point'], 'One hundredth of a percentage point. A move from 5.00% to 5.25% is 25 basis points.'),
+    'fiscal deficit': (['fiscal deficit'], 'The gap between what the government spends and what it earns, excluding borrowing. It is financed by borrowing, which can push bond yields up.'),
+    'current account deficit': (['current account deficit', 'cad'], 'When a country pays more abroad for goods, services and income than it earns. It must be funded by foreign capital, which links it to the currency.'),
+    'CRR and SLR': (['crr', 'slr', 'cash reserve ratio', 'statutory liquidity'], 'Cash reserve ratio: the share of deposits banks must keep with the RBI as cash. Statutory liquidity ratio: the share they must hold in safe, liquid assets such as government bonds.'),
+    'NPA': (['npa', 'npas', 'non-performing', 'gross npa'], 'Non-performing asset: a loan on which the borrower has stopped paying interest or principal for over 90 days.'),
+    'PMI': (['pmi', 'purchasing managers'], 'A survey index of business activity. Above 50 means the sector is expanding; below 50 means it is contracting.'),
+    'market cap vs enterprise value': (['market capitalisation', 'market cap', 'm-cap'], 'Market cap is the value of a company\'s shares. Enterprise value adds debt and subtracts cash, so it shows what it costs to buy the whole business.'),
+    'beta': (['beta'], 'How much a stock tends to move compared with the market. A beta of 1.3 means it has tended to move 13% when the market moves 10%.'),
+    'dividend yield': (['dividend yield', 'record date', 'ex-dividend', 'interim dividend'], 'Annual dividend divided by the share price. The record date decides who receives the dividend.'),
+    'IRR and MOIC': (['irr', 'moic'], 'Two ways to measure an investment return. MOIC is total money back divided by money put in. IRR is the yearly rate that makes the cash flows add up to zero, so it depends on timing.'),
+    'dry powder': (['dry powder'], 'Capital that private equity funds have raised from investors but not yet invested.'),
+    'carried interest': (['carried interest', 'carry', 'hurdle rate'], 'The share of profits (often 20%) a fund manager keeps once investors have earned a minimum return called the hurdle rate.'),
+    'open offer': (['open offer'], 'In India, a buyer who crosses 25% of a listed company must offer to buy a further stake from public shareholders under the SEBI takeover code.'),
+    'greenshoe': (['greenshoe', 'over-allotment'], 'An option to sell extra IPO shares if demand is strong, used by underwriters to stabilise the price after listing.'),
+    'lock-in': (['lock-in', 'lock in', 'lockin'], 'A period after an IPO during which certain shareholders cannot sell. It prevents a rush of selling right after listing.'),
+    'short squeeze': (['short squeeze'], 'A sharp rise caused by short sellers buying back shares to limit losses, which pushes the price up further.'),
+    'working capital': (['working capital'], 'Money tied up in running the business day to day: inventory and money owed by customers, minus money owed to suppliers.'),
+    'moat': (['moat'], 'A lasting advantage that protects a company\'s profits from competitors, such as brand, scale, network effects or switching costs.'),
+    'quantitative easing': (['quantitative easing', 'quantitative tightening', 'qe', 'qt'], 'A central bank buying (easing) or shedding (tightening) bonds to add or remove money from the financial system.'),
+    'tariff': (['tariff', 'tariffs'], 'A tax on imports. It raises the price of foreign goods and can shift trade, inflation and company margins.'),
+    'GDP': (['gdp', 'gross domestic product'], 'The total value of goods and services produced in an economy over a period; the standard measure of economic size and growth.'),
+})
+CONCEPT_PRIORITY += ['CCPS', 'yield curve', 'duration', 'carry trade', 'IRR and MOIC', 'dry powder', 'carried interest',
+                     'open offer', 'greenshoe', 'lock-in', 'fiscal deficit', 'current account deficit', 'CRR and SLR', 'NPA']
+
+# ---------- Concept of the day (rotates by date; no API call). (name, definition, worked example, PE / IB angle) ----------
+LESSON_BANK = [
+    ('Enterprise value vs equity value',
+     'Equity value is what the shares are worth. Enterprise value (EV) = equity value + debt - cash (and adds minority interests and preference shares). It is the price of the whole business.',
+     'Market cap 1,000; debt 400; cash 100. EV = 1,000 + 400 - 100 = 1,300.',
+     'A buyer takes over the debt too, so deals are priced on EV, not market cap.'),
+    'EV/EBITDA',
+    ('EV/EBITDA',
+     'EV divided by EBITDA (earnings before interest, tax, depreciation and amortisation). It compares companies with different debt levels and tax rates.',
+     'EV 1,300 and EBITDA 130 gives 10x. A rival at 8x looks cheaper, but check growth and quality first.',
+     'Entry and exit multiples drive private equity returns, so every deal is quoted this way.'),
+    ('IRR vs MOIC',
+     'MOIC is total money returned divided by money invested. IRR is the yearly return that sets the cash flows to zero, so timing matters.',
+     'Invest 100, get 250 after 5 years. MOIC = 2.5x. IRR = 2.5^(1/5) - 1, about 20.1% a year. The same 2.5x in 3 years is about 35.7%.',
+     'Funds report both. A quick exit lifts IRR even if MOIC stays the same.'),
+    ('How an LBO makes money',
+     'In a leveraged buyout the buyer funds a purchase with a lot of debt and a little equity, then repays the debt from the company\'s cash flow. Returns come from three sources: earnings growth, debt paydown, and a change in the exit multiple.',
+     'Buy at EV 1,000 (10x EBITDA of 100) with debt 600, equity 400. After 5 years EBITDA is 140, the multiple is still 10x, and debt falls to 300. Exit EV 1,400 minus debt 300 = equity 1,100, so MOIC = 2.75x. Gain of 700 = 400 from growth + 300 from debt paydown.',
+     'This split tells you whether a deal needs the multiple to rise, which is the riskiest source.'),
+    ('Anchor investors in an IPO',
+     'Large institutions allotted shares at the IPO price the day before the issue opens. Under SEBI rules half of their shares are locked in for 30 days and the rest for 90 days.',
+     'If a 1,000 crore IPO has 300 crore from anchors, public investors see strong institutional demand before bidding.',
+     'A strong anchor book signals confidence but does not guarantee listing gains.'),
+    ('Fresh issue vs offer for sale',
+     'In a fresh issue the company gets new money. In an offer for sale (OFS) existing shareholders sell and the company gets nothing.',
+     'An IPO of 500 crore with 400 fresh and 100 OFS adds 400 crore to the company; the 100 crore goes to the sellers.',
+     'A mostly-OFS IPO often means early investors are exiting; check who is selling and why.'),
+    ('The yield curve',
+     'A line showing bond yields from short to long maturities. Normally longer bonds yield more. When short yields exceed long ones the curve is inverted, which has often come before slowdowns.',
+     'If the 2-year yields 5% and the 10-year 4.5%, the curve is inverted by 50 basis points.',
+     'It shapes borrowing costs for leveraged deals and the valuations investors will pay.'),
+    ('Bond duration',
+     'Duration estimates how much a bond\'s price changes when interest rates move. It is roughly the % price change for a 1 percentage point change in yield.',
+     'A bond with duration 7 loses about 7% if yields rise 1 point, and gains about 7% if yields fall 1 point.',
+     'Rising yields hurt long-duration assets, including the present value of far-off profits in growth companies.'),
+    ('Credit spread',
+     'The extra yield a corporate bond pays over a government bond of the same maturity. It is the market\'s price of default risk.',
+     'Government 10-year at 7.0%; a company bond at 8.5%. Spread = 150 basis points.',
+     'Wider spreads mean debt is costlier, which squeezes buyout financing and private credit pricing.'),
+    ('Operating leverage',
+     'When a business has high fixed costs, a small rise in sales produces a larger rise in profit, and a small fall does larger damage.',
+     'Revenue 100, fixed costs 40, variable costs 40, profit 20. Revenue up 10% to 110: variable costs 44, profit 26, a 30% jump.',
+     'It explains why profits swing more than revenue for airlines, steel and hospitals.'),
+    ('Free cash flow',
+     'Free cash flow (FCF) is cash from operations minus capital expenditure. It is the cash left for lenders and owners.',
+     'Operating cash flow 200, capex 120. FCF = 80.',
+     'FCF repays acquisition debt, so lenders and PE firms focus on it more than on reported profit.'),
+    ('DCF and the discount rate',
+     'A discounted cash flow (DCF) values a business as the present value of its future free cash flows. The discount rate, often the WACC (weighted average cost of capital), turns future cash into today\'s value.',
+     'Receiving 110 in one year at a 10% discount rate is worth 110 / 1.10 = 100 today.',
+     'A small change in the discount rate moves valuations a lot, which is why higher yields lower stock values.'),
+    ('Economic moat',
+     'A durable advantage that protects profits from competition: brand, scale, network effects, switching costs or regulation.',
+     'A payments network becomes more useful as more people join, so rivals struggle to catch up.',
+     'Investors pay higher multiples for companies they believe have a moat that lasts.'),
+    ('CRR, SLR and repo',
+     'The repo rate is what the RBI charges banks for short-term loans. The cash reserve ratio (CRR) is the share of deposits banks keep with the RBI. The statutory liquidity ratio (SLR) is the share they hold in safe assets such as government bonds.',
+     'A CRR cut frees cash for lending; a repo cut lowers banks\' funding cost.',
+     'These levers set liquidity and lending rates across the economy.'),
+    ('Fiscal deficit',
+     'The government\'s spending minus its receipts, excluding borrowing. It shows how much the government must borrow in a year.',
+     'Spending 50 and receipts 45 gives a deficit of 5, about 10% of spending.',
+     'Heavy borrowing can push up bond yields, raising costs for companies too.'),
+    ('Current account deficit and the rupee',
+     'The current account tracks a country\'s trade and income with the world. A deficit has to be financed by foreign capital, so the currency depends on investor flows.',
+     'India imports more oil than it exports goods worth; the gap must be funded by FDI and portfolio inflows.',
+     'When flows reverse, the rupee falls, which hurts importers and helps exporters.'),
+    ('Basis points and why they matter',
+     'A basis point is 0.01 percentage point. Rates and spreads are quoted this way to avoid confusion between % and percentage points.',
+     'A rise from 6.50% to 6.75% is 25 basis points, not 0.25%.',
+     'Loan pricing is quoted in basis points over a benchmark.'),
+    ('Control vs minority stakes in India',
+     'Crossing 25% in a listed company triggers a mandatory open offer under the SEBI takeover code. Above 25% a holder can block special resolutions (which need 75%). Above 50% gives control of ordinary decisions.',
+     'A fund buying 16% is a minority investor; buying 26% has to offer to buy more from the public.',
+     'Stake size decides the rights an investor needs to negotiate: board seats, veto rights and exit terms.'),
+    ('CCPS and structured investments',
+     'Compulsorily convertible preference shares are preference shares that must convert into equity later. Until then they rank above ordinary shares for dividends and in a wind-up.',
+     'An investor puts in 100 crore as CCPS, converting at a fixed price in 18 months, locking in the entry price.',
+     'Structures like this let investors protect the downside while giving promoters time and a known price.'),
+    ('QIP, rights issue and preferential allotment',
+     'Three ways a listed company raises equity. A QIP sells to institutions. A rights issue offers new shares to existing shareholders. A preferential allotment sells to chosen investors, often promoters.',
+     'A QIP of 1,000 crore at a small discount to market is quick; a rights issue takes longer but keeps existing holders whole.',
+     'The route reveals who the company wants as a shareholder and how urgent the need for cash is.'),
+    ('Dry powder and the J-curve',
+     'Dry powder is committed capital a fund has not yet invested. The J-curve is the typical dip in a fund\'s reported returns in early years (fees and write-downs) before gains arrive.',
+     'A fund of 1,000 crore that has invested 600 has 400 crore of dry powder.',
+     'Lots of dry powder means more buyers chasing deals, which can push prices up.'),
+    ('Carried interest and the hurdle rate',
+     'Carried interest is the share of profits (often 20%) that managers keep after investors earn a minimum return called the hurdle rate (often around 8% a year).',
+     'Investors put in 100 and the fund returns 160. Profit is 60, and a 20% carry on profits above the hurdle goes to managers.',
+     'It is why PE managers earn most from the upside of exits.'),
+    ('P/E, forward P/E and PEG',
+     'P/E is price divided by earnings per share. Forward P/E uses expected earnings. The PEG divides P/E by the growth rate, so fast growers can look fair even with a high P/E.',
+     'Price 600, EPS 20: P/E 30. If earnings grow 30% a year, PEG = 30 / 30 = 1.',
+     'Compare multiples within the same sector and growth range.'),
+    ('Beta',
+     'Beta measures how a stock has moved relative to the market. Above 1 means more volatile than the market; below 1, less.',
+     'Beta 1.3: if the index falls 10%, the stock has tended to fall about 13%.',
+     'Beta feeds the cost of equity in a valuation model.'),
+    ('Working capital',
+     'The money tied up in day-to-day operations: inventory and receivables minus payables. Growing businesses often need more of it.',
+     'A distributor with 90 days of inventory and 60 days of credit to customers needs cash before it is paid.',
+     'Lenders watch working capital because cash tied up here cannot repay debt.'),
+    ('Tariffs and trade',
+     'A tariff is a tax on imports. It raises the price of foreign goods, which can protect local producers but also lift costs and inflation.',
+     'A 20% tariff on an imported part of 100 raises its landed cost to 120 before any other costs.',
+     'Tariffs change margins, supply chains and which countries attract new factories.'),
+    ('Quantitative easing and tightening',
+     'In quantitative easing a central bank buys bonds to add money and push yields down. Quantitative tightening reverses it.',
+     'If the central bank buys 100 of bonds, prices rise and yields fall, making borrowing cheaper.',
+     'QE lowers discount rates, which supported asset prices; tightening works the other way.'),
+    ('Greenshoe option',
+     'A greenshoe lets underwriters sell up to about 15% more shares than the base IPO if demand is strong, and buy shares back if the price falls, to steady trading.',
+     'A 1,000 crore base issue with a 15% greenshoe could grow to 1,150 crore.',
+     'Signals strong demand and supports price stability after listing.'),
+]
+LESSON_BANK = [x for x in LESSON_BANK if not isinstance(x, str)]

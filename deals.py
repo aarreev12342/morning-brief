@@ -35,7 +35,7 @@ INVESTOR_RE = re.compile(r'^(.{2,40}?)\s+(?:to acquire|acquires|to invest|invest
                          r'may take|may acquire|may invest|to snap up|agrees to buy|agrees to acquire)\b', re.I)
 TARGET_RE = re.compile(r'(?:stake in|acquire|acquires|acquisition of|buys|buy|invest(?:s)? in)\s+(.{2,50}?)'
                        r'(?:\s+for\b|\s+at\b|\s+in\b|\s+from\b|,|$)', re.I)
-INDIA_RE = re.compile(r'₹|\bcrore\b|\brs\.?\s?\d|\bindia\b|\bindian\b|\bsebi\b|\bnse\b|\bbse\b|bengaluru|mumbai|delhi|'
+INDIA_RE = re.compile(r'₹|\bcrore\b|\brs\.?\s?\d|\bindia\b|\bsebi\b|\bnse\b|\bbse\b|bengaluru|mumbai|delhi|'
                       r'gurugram|hyderabad|chennai|pune', re.I)
 
 
@@ -117,11 +117,17 @@ def update(stories, extras, now):
 
 
 # ---------------------------------------------------------------- PitchBook-style view
+GENERIC_INVESTORS = ('public', 'institutional', 'investors', 'retail', 'major', 'domestic', 'foreign', 'existing', 'new investors',
+                     'family office', 'anchor', 'promoter', 'company', 'govt', 'government')
+
+
 def investor_of(r):
-    if r.get('buyer_investor'):
-        return r['buyer_investor']
-    m = INVESTOR_RE.match(r.get('headline', ''))
-    return m.group(1).strip() if m else ''
+    name = r.get('buyer_investor') or ''
+    if not name:
+        m = INVESTOR_RE.match(r.get('headline', ''))
+        name = m.group(1).strip() if m else ''
+    low = name.lower()
+    return '' if not name or any(low.startswith(g) for g in GENERIC_INVESTORS) else name
 
 
 def company_of(r):

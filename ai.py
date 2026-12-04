@@ -399,6 +399,69 @@ def run_learn(g, ms, now):
     return hit if hit.get('mechanism') not in (None, 'Not disclosed') or hit.get('story') != 'Not disclosed' else None
 
 
+SYNOPSIS_PROMPT = RULES + '''
+
+For each story write a newspaper-style paragraph of 2 to 3 sentences (about 45 to 70 words). The first sentence says what
+happened; the next adds the most important detail from the text. Use ONLY facts in the headline and summary given.
+If the summary says little, write ONE sentence restating the headline in plain words. Never add causes, numbers or names
+that are not in the text. Do not start with the company name every time; vary the openings like a newspaper.
+
+Return JSON: {"items": [{"id": 0, "synopsis": "..."}]}
+
+STORIES:
+{STORIES}
+'''
+
+
+def synopsis_targets(stories, plan):
+    """The stories the page will show, in priority order, that have enough feed text to expand."""
+    seen, order = set(), []
+
+    def add(s):
+        if s and s['url'] not in seen:
+            seen.add(s['url'])
+            order.append(s)
+    add(plan['lead'])
+    for s in plan['secondary'] + plan['top_deals']:
+        add(s)
+    for desk in C.DESK_ORDER:
+        for s in plan['by_desk'].get(desk, [])[:C.MAX_PER_DESK]:
+            add(s)
+    return [s for s in order if len(s['summary']) >= C.SYNOPSIS_MIN_SOURCE_CHARS][:C.AI_SYNOPSIS_MAX]
+
+
+def run_synopsis(g, stories, plan, stamp):
+    """One paragraph per story from the headline and feed summary only (no article download).
+    Cached per story for 24 hours, so a normal run asks Gemini about only the few new stories."""
+    out, need = {}, []
+    for s in synopsis_targets(stories, plan):
+        hit = g.cache_get('syn|' + sha(PROMPT_VERSION, s['url']))
+        if hit is None:
+            need.append(s)
+        elif hit.get('text'):
+            out[s['id']] = hit['text']
+    for i in range(0, len(need), C.AI_SYNOPSIS_BATCH):
+        batch = need[i:i + C.AI_SYNOPSIS_BATCH]
+        srcs = {s['id']: f"{s['headline']}. {s['summary']}" for s in batch}
+        block = '\n'.join(f"[id={sid}] {t[:700]}" for sid, t in srcs.items())
+        data = g.ask('synopsis', SYNOPSIS_PROMPT.replace('{STORIES}', block), 'synbatch|' + sha(block), stamp)
+        if not isinstance(data, dict):
+            continue                       # leave uncached so a later run retries; the page shows the feed summary
+        got = set()
+        for it in _items(data):
+            sid = _sid(it)
+            text = it.get('synopsis')
+            if sid not in srcs or not isinstance(text, str):
+                continue
+            text = ' '.join(text.split())
+            got.add(sid)
+            ok = 40 <= len(text) <= 560 and numbers_ok(text, srcs[sid])
+            g.put('syn|' + sha(PROMPT_VERSION, next(s['url'] for s in batch if s['id'] == sid)), {'text': text if ok else ''})
+            if ok:
+                out[sid] = text
+    return out
+
+
 def numbers_text(tables):
     lines = []
     for group, rows in tables.items():
@@ -423,7 +486,7 @@ def _sid(it):
 
 def run(g, stories, plan, tables, now):
     out = {'read': [], 'read_at': '', 'lesson': None, 'questions': [],
-           'summaries': {}, 'deals': {}, 'rows': [], 'whys': {}}
+           'summaries': {}, 'deals': {}, 'rows': [], 'whys': {}, 'synopsis': {}}
     if not g.ok:
         return out
     stamp = now.strftime('%H:%M')
@@ -597,4 +660,7 @@ def run(g, stories, plan, tables, now):
                 if usable:
                     results[sid] = row
         out['rows'] = [results[s['id']] for s in ear if s['id'] in results]
+
+    # ---- 5. a newspaper-style paragraph for every story the page shows (batched, cached 24 h)
+    out['synopsis'] = run_synopsis(g, stories, plan, stamp)
     return out
