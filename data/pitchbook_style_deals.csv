@@ -1,7 +1,4 @@
 date,company,investor,deal_type,sector,geography,deal_value,stake,valuation,stage,use_of_proceeds,strategic_rationale,exit_route,source_url
-2026-11-13,,,IPO & Block Deals,,,,,,Subscribed,,,,https://www.livemint.com/market/anthropics-ipo-is-about-six-times-oversubscribed-11794519373423.html
-2026-11-13,,,M&A / Control Deals,Consumer / retail,India,Rs 451.32 crore,,,Announced,,,,https://www.business-standard.com/companies/news/nhc-foods-expands-portfolio-with-sachmaas-acquisition-q2-net-up-16-times-126111201291_1.html
-2026-11-13,,,IPO & Block Deals,,,$64.4 billion,,,Subscribed,,,,https://economictimes.indiatimes.com/markets/us-stocks/news/anthropics-ipo-is-about-six-times-oversubscribed-bloomberg-news-reports/articleshow/135786658.cms
 2026-11-13,,,IPO & Block Deals,,India,$600 million,15%,,Rumor,,,,https://economictimes.indiatimes.com/markets/ipos/fpos/carlsberg-said-to-start-road-show-for-600-million-india-ipo/articleshow/135790402.cms
 2026-11-13,,,IPO & Block Deals,,India,$600 million,,,Announced,,,,https://www.livemint.com/market/ipo/carlsberg-said-set-to-start-road-show-for-600-million-india-ipo-11794550406892.html
 2026-11-12,,,IPO & Block Deals,,,,,,Announced,,,,https://economictimes.indiatimes.com/markets/stocks/news/from-spacex-to-anthropic-markets-have-a-new-playbook-for-mega-share-debuts/articleshow/135756798.cms
@@ -399,3 +396,6 @@ date,company,investor,deal_type,sector,geography,deal_value,stake,valuation,stag
 2026-12-06,,,M&A / Control Deals,Industrials / infra,India,₹757,,,Announced,,,,https://www.thehindubusinessline.com/economy/logistics/southern-railway-splits-757-crore-tambaramchengalpattu-fourth-line-project-over-land-acquisition-hurdles/article71783734.ece
 2026-12-06,,,IPO & Block Deals,NBFC / financial services,,,,,IPO Open,,,,https://inc42.com/buzz/lending-tech-startup-fibes-ipo-to-open-on-december-10/
 2026-12-07,,,VC / Startup Funding,Technology / AI,,$8 Mn,,,Announced,,,,https://inc42.com/buzz/invest-tech-trackk-raises-8-mn-to-fuel-expansion/
+2026-12-07,,,IPO & Block Deals,,India,₹425,,,Announced,,,,https://www.thehindubusinessline.com/markets/atomberg-to-launch-425-crore-ipo-on-december-11/article71785685.ece
+2026-12-06,Karanja Terminal near Mumbai; plans ₹2,,M&A / Control Deals,,India,₹682,,,Rumor,,,,https://www.thehindubusinessline.com/economy/logistics/adani-ports-sez-completes-682-cr-acquisition-of-karanja-terminal-near-mumbai-plans-2000-cr-expansion/article71783321.ece
+2026-12-06,,Techno Digital,PE & Growth Equity,,India,₹300 crore,,,Rumor,,,,https://www.thehindubusinessline.com/info-tech/techno-digital-to-invest-around-300-crore-for-capacity-expansion-in-next-6-months-mulls-30-mw-of-capacity-addition-in-chennai/article71783481.ece
