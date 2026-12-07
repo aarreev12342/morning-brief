@@ -1,5 +1,4 @@
 date,company,investor,deal_type,sector,geography,deal_value,stake,valuation,stage,use_of_proceeds,strategic_rationale,exit_route,source_url
-2026-11-12,,,M&A / Control Deals,Consumer / retail,India,$180 million,,,Announced,,,,https://www.business-standard.com/companies/news/adyar-ananda-bhavan-sells-majority-stake-to-bodhi-tree-for-180-million-126111201795_1.html
 2026-11-13,,,IPO & Block Deals,,,,,,Subscribed,,,,https://www.livemint.com/market/anthropics-ipo-is-about-six-times-oversubscribed-11794519373423.html
 2026-11-13,,,M&A / Control Deals,Consumer / retail,India,Rs 451.32 crore,,,Announced,,,,https://www.business-standard.com/companies/news/nhc-foods-expands-portfolio-with-sachmaas-acquisition-q2-net-up-16-times-126111201291_1.html
 2026-11-13,,,IPO & Block Deals,,,$64.4 billion,,,Subscribed,,,,https://economictimes.indiatimes.com/markets/us-stocks/news/anthropics-ipo-is-about-six-times-oversubscribed-bloomberg-news-reports/articleshow/135786658.cms
@@ -399,3 +398,4 @@ date,company,investor,deal_type,sector,geography,deal_value,stake,valuation,stag
 2026-12-06,,,IPO & Block Deals,,India,,,,Rumor,,,,https://www.livemint.com/companies/news/tata-sons-prepares-for-ipo-by-august-2027-but-tata-trusts-dispute-could-delay-indias-potential-stock-market-listing-11796551474645.html
 2026-12-06,,,M&A / Control Deals,Industrials / infra,India,₹757,,,Announced,,,,https://www.thehindubusinessline.com/economy/logistics/southern-railway-splits-757-crore-tambaramchengalpattu-fourth-line-project-over-land-acquisition-hurdles/article71783734.ece
 2026-12-06,,,IPO & Block Deals,NBFC / financial services,,,,,IPO Open,,,,https://inc42.com/buzz/lending-tech-startup-fibes-ipo-to-open-on-december-10/
+2026-12-07,,,VC / Startup Funding,Technology / AI,,$8 Mn,,,Announced,,,,https://inc42.com/buzz/invest-tech-trackk-raises-8-mn-to-fuel-expansion/
