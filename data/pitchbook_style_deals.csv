@@ -1,7 +1,4 @@
 date,company,investor,deal_type,sector,geography,deal_value,stake,valuation,stage,use_of_proceeds,strategic_rationale,exit_route,source_url
-2026-11-13,,,IPO & Block Deals,,India,$600 million,15%,,Rumor,,,,https://economictimes.indiatimes.com/markets/ipos/fpos/carlsberg-said-to-start-road-show-for-600-million-india-ipo/articleshow/135790402.cms
-2026-11-13,,,IPO & Block Deals,,India,$600 million,,,Announced,,,,https://www.livemint.com/market/ipo/carlsberg-said-set-to-start-road-show-for-600-million-india-ipo-11794550406892.html
-2026-11-12,,,IPO & Block Deals,,,,,,Announced,,,,https://economictimes.indiatimes.com/markets/stocks/news/from-spacex-to-anthropic-markets-have-a-new-playbook-for-mega-share-debuts/articleshow/135756798.cms
 2026-11-13,,,M&A / Control Deals,,,,,,Rumor,,,,https://economictimes.indiatimes.com/industry/telecom/et-exclusive-sunil-mittal-says-bharti-group-open-to-raising-oneweb-stake-to-30-rules-out-majority-control/articleshow/135786664.cms
 2026-11-13,smart metering player IntelliSmart,Adani Energy,M&A / Control Deals,Energy / power,India,"₹3,050 crore",100%,,Announced,,,,https://www.business-standard.com/companies/people/adani-energy-acquires-smart-metering-player-intellismart-for-3-050-crore-126111300562_1.html
 2026-11-13,,,M&A / Control Deals,Technology / AI,,$3.5 trillion,,,Rumor,,,,https://economictimes.indiatimes.com/markets/us-stocks/news/tesla-spacex-merger-musk-eyes-december-deal-announcement/slideshow/135793745.cms
@@ -399,3 +396,6 @@ date,company,investor,deal_type,sector,geography,deal_value,stake,valuation,stag
 2026-12-07,,,IPO & Block Deals,,India,₹425,,,Announced,,,,https://www.thehindubusinessline.com/markets/atomberg-to-launch-425-crore-ipo-on-december-11/article71785685.ece
 2026-12-06,Karanja Terminal near Mumbai; plans ₹2,,M&A / Control Deals,,India,₹682,,,Rumor,,,,https://www.thehindubusinessline.com/economy/logistics/adani-ports-sez-completes-682-cr-acquisition-of-karanja-terminal-near-mumbai-plans-2000-cr-expansion/article71783321.ece
 2026-12-06,,Techno Digital,PE & Growth Equity,,India,₹300 crore,,,Rumor,,,,https://www.thehindubusinessline.com/info-tech/techno-digital-to-invest-around-300-crore-for-capacity-expansion-in-next-6-months-mulls-30-mw-of-capacity-addition-in-chennai/article71783481.ece
+2026-12-07,,,PE & Growth Equity,,India,$150 million,,,Announced,,,,https://www.livemint.com/companies/news/polyhose-india-explores-minority-stake-sale-to-raise-up-to-150-million-11796611852601.html
+2026-12-07,,,IPO & Block Deals,,India,₹632 Cr,,,Announced,,,,https://inc42.com/buzz/firstcry-subsidiary-swara-baby-cuts-ipo-size-to-%e2%82%b9632-cr-after-undersubscription/
+2026-12-07,,,IPO & Block Deals,,India,"₹3,350",,,Announced,,,,https://www.thehindubusinessline.com/markets/stock-markets/oyo-parent-prism-to-launch-3350-cr-ipo-on-dec-11-price-band-set-at-12-13/article71785725.ece
