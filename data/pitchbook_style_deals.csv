@@ -1,9 +1,4 @@
 date,company,investor,deal_type,sector,geography,deal_value,stake,valuation,stage,use_of_proceeds,strategic_rationale,exit_route,source_url
-2026-11-13,,,IPO & Block Deals,NBFC / financial services,India,$600 million,,,Rumor,,,,https://www.livemint.com/market/stock-market-news/upcoming-ipo-razorpay-gets-sebi-nod-for-ipo-launch-top-things-to-know-about-the-issue-11794586427364.html
-2026-11-13,,,IPO & Block Deals,NBFC / financial services,India,rs,,,Rumor,,,,https://www.livemint.com/market/ipo/airtel-payments-bank-ipo-in-pipeline-bharti-airtel-payments-business-eyes-d-street-debut-says-report-11794586839337.html
-2026-11-13,,Reliance,PE & Growth Equity,,India,₹1 lakh crore,,,Rumor,,,,https://www.livemint.com/companies/news/reliance-to-invest-rs-1-lakh-crore-in-andhra-pradesh-plans-3-lakh-job-opportunities-with-biogas-plants-11794593546518.html
-2026-11-14,,,IPO & Block Deals,NBFC / financial services,India,"₹6,000 Cr",,,Announced,,,,https://inc42.com/buzz/razorpay-gets-sebi-nod-for-%e2%82%b96000-cr-ipo/
-2026-11-14,,,PE & Growth Equity,Technology / AI,India,"₹1,855 Cr",,,Announced,,,,https://inc42.com/buzz/softbank-offloads-meesho-shares-worth-%e2%82%b91855-cr/
 2026-11-14,,,PE & Growth Equity,,India,"Rs 1,885 cr",,,Announced,,,,https://economictimes.indiatimes.com/markets/stocks/news/softbank-further-trims-india-exposure-offloads-meesho-shares-worth-rs-1885-cr/articleshow/135820907.cms
 2026-11-14,,,IPO & Block Deals,Technology / AI,,$1.4 trillion,,,Announced,,,,https://economictimes.indiatimes.com/markets/us-stocks/news/wall-st-week-ahead-nvidia-results-anthropic-ipo-pose-tests-for-tumultuous-ai-trade/articleshow/135821735.cms
 2026-11-14,,,IPO & Block Deals,,,,,,Announced,,,,https://economictimes.indiatimes.com/markets/us-stocks/news/us-supreme-court-to-consider-lawsuit-over-robinhoods-2021-ipo/articleshow/135821666.cms
@@ -399,3 +394,8 @@ date,company,investor,deal_type,sector,geography,deal_value,stake,valuation,stag
 2026-12-07,,,IPO & Block Deals,,,,,,Announced,,,,https://www.livemint.com/technology/fibe-leans-on-merchant-sourced-loans-to-fuel-growth-as-ipo-nears-11796648407359.html
 2026-12-07,,,IPO & Block Deals,Technology / AI,India,₹662.7 Cr,,,Subscribed,,,,https://inc42.com/buzz/travelstack-ipo-subscribed-17-so-far-on-day-2-qibs-lead-demand/
 2026-12-07,,,IPO & Block Deals,Energy / power,,,,,Rumor,,,,https://www.thehindubusinessline.com/info-tech/cyberattacks-hamper-asia-inc-from-factory-floors-to-ipo-plans/article71785934.ece
+2026-12-08,,,IPO & Block Deals,Consumer / retail,India,$751.6 million,,,Announced,,,,https://www.thehindubusinessline.com/markets/stock-markets/indian-consumer-appliances-maker-atomberg-seeks-up-to-7516-million-valuation-in-ipo/article71789931.ece
+2026-12-08,Israeli firm Mellanox,,M&A / Control Deals,,,$6.9 billion,,,Announced,,,,https://www.livemint.com/companies/news/nvidia-agreed-to-secret-deal-with-china-for-6-9-billion-acquisition-of-israeli-firm-mellanox-in-2020-11796692627239.html
+2026-12-08,,,IPO & Block Deals,,India,₹700,,,Announced,,,,https://www.livemint.com/companies/scripbox-iifl-nuvama-ipo-700-800-crore-ipo-11796651211978.html
+2026-12-08,,Cortex,PE & Growth Equity,Technology / AI,India,"₹60,000 Cr",,,Announced,,,,https://inc42.com/buzz/cortex-to-invest-%e2%82%b960000-cr-to-build-ai-data-centres-in-maharashtra/
+2026-12-08,,,IPO & Block Deals,,India,₹172,,,Announced,,,,https://www.thehindubusinessline.com/markets/matangi-rubber-makes-muted-debut-on-bourses-lists-at-ipo-price-of-172-on-nse/article71790012.ece
