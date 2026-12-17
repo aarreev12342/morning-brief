@@ -1,11 +1,4 @@
 date,company,investor,deal_type,sector,geography,deal_value,stake,valuation,stage,use_of_proceeds,strategic_rationale,exit_route,source_url
-2026-11-21,,,IPO & Block Deals,,,,,,Announced,,,,https://www.livemint.com/market/stock-market-news/upcoming-dividend-split-rights-issue-record-dates-next-week-nov-23-27-pashupati-cotspin-zee-ent-varvee-and-more-11795245232145.html
-2026-11-21,entity — All we know,,PE & Growth Equity,,,rs,50%,,Announced,,,,https://www.livemint.com/companies/news/voltas-signs-joint-venture-agreement-with-atomberg-innovation-to-hold-50-stake-in-entity-all-we-know-11795248836596.html
-2026-11-21,,,IPO & Block Deals,,India,₹9.25,,,Rumor,,,,https://www.livemint.com/market/ipo/mahanadi-coalfields-ipo-gmp-check-down-92-from-rs-9-25-to-rs-0-7-issue-struggles-to-attract-bids-subscribe-or-avoid-11795252154826.html
-2026-11-21,,,PE & Growth Equity,Technology / AI,India,,,,Announced,,,,https://inc42.com/features/sarvams-token-factory-raises-indias-ai-inference-stakes/
-2026-11-22,AI technology,,VC / Startup Funding,Technology / AI,,$75 million,,,Rumor,,,,https://www.livemint.com/companies/news/bloom-raises-75-million-from-kedaara-capital-to-accelerate-expansion-invest-in-ai-technology-11795284401832.html
-2026-11-22,,,IPO & Block Deals,,India,,,,Announced,,,,https://inc42.com/features/indian-startup-ipo-tracker-2026/
-2026-11-20,,,IPO & Block Deals,Technology / AI,India,,,,Announced,,,,https://www.business-standard.com/markets/news/indian-investors-show-strong-appetite-for-anthropic-s-blockbuster-ipo-126112001087_1.html
 2026-11-22,,,IPO & Block Deals,,,rs,,,Rumor,,,,https://www.business-standard.com/companies/news/mahindra-last-mile-mobility-eyes-ipo-in-18-months-to-fund-next-growth-phase-126112200170_1.html
 2026-11-22,,,IPO & Block Deals,Real estate,India,"Rs 17,000 crore",,,Rumor,,,,https://www.business-standard.com/markets/ipo/invit-ipo-rush-gathers-pace-4-5-trusts-likely-to-go-public-by-mar-2027-126112200225_1.html
 2026-11-22,,,IPO & Block Deals,,,,,,Announced,,,,https://www.livemint.com/companies/like-spacex-anthropic-ran-an-unusual-ipo-process-chafing-some-bankers-11795345268760.html
@@ -399,3 +392,10 @@ date,company,investor,deal_type,sector,geography,deal_value,stake,valuation,stag
 2026-12-17,Go Zero,Kwality Wall's,PE & Growth Equity,,India,₹600 Cr,63.7%,,Announced,,,,https://inc42.com/buzz/kwality-walls-to-pick-up-63-7-stake-in-go-zero-at-%e2%82%b9600-cr-valuation/
 2026-12-17,majority stake,Nykaa shares rise 1.3% as it,M&A / Control Deals,,India,₹376.95,,,Announced,,,,https://www.thehindubusinessline.com/markets/stock-markets/nykaa-shares-rise-13-as-it-buys-majority-stake-in-deepika-padukones-82-east/article71826149.ece
 2026-12-17,,,IPO & Block Deals,,India,₹135,,,Announced,,,,https://www.thehindubusinessline.com/markets/stock-markets/krishna-buildspace-to-launch-135-cr-ipo-on-dec-22-price-band-fixed-at-129-136/article71825973.ece
+2026-12-17,,,IPO & Block Deals,Industrials / infra,,,,,Announced,,,,https://www.livemint.com/market/ipo/upcoming-ipo-sagar-defence-engineering-set-for-public-issue-launch-date-price-band-listing-date-and-other-details-11797525060750.html
+2026-12-17,,,IPO & Block Deals,,India,"₹3,350 crore",7%,,Announced,,,,https://www.livemint.com/companies/news/zostels-unfinished-oyo-deal-returns-to-court-a-day-before-prism-s-rs-3-350-crore-ipo-listing-11797521532212.html
+2026-12-17,,,PE & Growth Equity,Consumer / retail,India,"₹1,636 Cr",,,Announced,,,,https://inc42.com/buzz/peak-xv-partners-offloads-honasa-consumers-shares-worth-%e2%82%b91636-cr/
+2026-12-17,,,IPO & Block Deals,,India,,,,Announced,,,,https://inc42.com/buzz/fibe-parent-social-worth-technologies-lists-at-2-18-discount-on-bse/
+2026-12-17,,,IPO & Block Deals,,India,rs,,,Subscribed,,,,https://www.thehindubusinessline.com/markets/carlsberg-ipo-day-1-subscription-status-live-news-updates/article71825607.ece
+2026-12-17,,,IPO & Block Deals,Consumer / retail,India,"Rs 2,115 crore",,,Subscribed,,,,https://www.business-standard.com/markets/ipo/svatantra-microfin-ipo-subscribed-47-on-day-2-qib-portion-fully-booked-126121701076_1.html
+2026-12-17,,ReNew,PE & Growth Equity,Energy / power,India,"₹13,000 crore",,,Announced,,,,https://www.business-standard.com/companies/news/renew-to-invest-13-000-crore-in-2-gw-renewable-energy-projects-in-gujarat-126121701086_1.html
