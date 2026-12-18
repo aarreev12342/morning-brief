@@ -1,14 +1,4 @@
 date,company,investor,deal_type,sector,geography,deal_value,stake,valuation,stage,use_of_proceeds,strategic_rationale,exit_route,source_url
-2026-11-22,,,IPO & Block Deals,,,,,,Announced,,,,https://economictimes.indiatimes.com/news/international/business/like-spacex-anthropic-ran-an-unusual-ipo-process-chafing-some-bankers/articleshow/136073810.cms
-2026-11-22,,,M&A / Control Deals,Industrials / infra,India,"₹28,000 crore",100%,,Announced,,,,https://www.livemint.com/companies/news/tata-steel-s-28-000-crore-deal-with-apl-apollo-is-part-of-a-two-stage-transaction-11795360468769.html
-2026-11-22,,,IPO & Block Deals,,India,,,,Rumor,,,,https://economictimes.indiatimes.com/industry/cons-products/liquor/pernod-ricard-weighs-india-ipo-as-market-closes-in-on-us-in-global-sales/articleshow/136081688.cms
-2026-11-23,,,IPO & Block Deals,,,,,,Rumor,,,,https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/oyo-eyes-ipo-again-ev-makers-expand-dealerships/articleshow/136086699.cms
-2026-11-23,,,M&A / Control Deals,Industrials / infra,India,"₹32,000 cr",,,Announced,,,,https://www.livemint.com/market/stock-market-news/tata-steel-shares-fall-5-as-investors-weigh-rs-32-000-cr-apl-apollo-acquisition-plan-should-you-buy-check-key-levels-11795406091656.html
-2026-11-23,PGP Glass,Brookfield,M&A / Control Deals,,,$1.7 billion,,,Announced,,,,https://www.livemint.com/companies/news/brookfield-to-acquire-pgp-glass-blackstone-1-7-billion-11795409557465.html
-2026-11-23,,Attero,PE & Growth Equity,,India,"₹3,000 cr",,,Rumor,,,,https://www.business-standard.com/companies/news/attero-to-invest-3-000-cr-to-expand-critical-mineral-extraction-capacity-126112300238_1.html
-2026-11-23,,,IPO & Block Deals,,,,,,Announced,,,,https://economictimes.indiatimes.com/news/company/corporate-trends/chandrasekaran-to-push-tata-sons-ipo-plan-at-board-meet-company-valued-at-up-to-rs-18-lakh-crore/articleshow/136082694.cms
-2026-11-23,PGP Glass,Brookfield,M&A / Control Deals,,,$1.7 billion,,,Announced,,,,https://www.business-standard.com/companies/news/brookfield-agrees-to-acquire-pgp-glass-from-blackstone-for-1-7-billion-126112300264_1.html
-2026-11-23,,,M&A / Control Deals,,,,,,Announced,,,,https://www.business-standard.com/companies/news/supreme-court-it-department-case-reliance-merger-tax-case-companies-126112300492_1.html
 2026-11-23,,,IPO & Block Deals,,India,₹140,,,Announced,,,,https://www.business-standard.com/markets/news/milky-mist-gains-5-on-jm-financial-s-bullish-call-up-140-from-ipo-price-126112300622_1.html
 2026-11-23,,,IPO & Block Deals,Energy / power,India,,,,Subscribed,,,,https://www.thehindubusinessline.com/markets/stock-markets/coal-india-unit-mahanadis-ipo-fully-subscribed-on-final-day-led-by-institutional-investors/article71734460.ece
 2026-11-23,,,VC / Startup Funding,Industrials / infra,India,$300 mn,,,Announced,,,,https://economictimes.indiatimes.com/markets/stocks/news/adani-airport-raises-300-mn-from-360-one-asset-taking-total-equity-infusion-to-1-35-bn/articleshow/136104118.cms
@@ -399,3 +389,13 @@ date,company,investor,deal_type,sector,geography,deal_value,stake,valuation,stag
 2026-12-17,,,M&A / Control Deals,,India,,,,Announced,,,,https://www.livemint.com/companies/news/aditya-birla-group-times-of-india-consortium-completes-rcb-acquisition-11797527928769.html
 2026-12-17,,,PE & Growth Equity,,,$250 million,,,Announced,,,,https://www.livemint.com/companies/news/cashfree-holds-talks-with-paytm-investors-for-stake-sale-at-250-million-valuation-11797511343665.html
 2026-12-18,,,IPO & Block Deals,Consumer / retail,India,,,,Announced,,,,https://www.business-standard.com/markets/news/sebi-s-gmp-clampdown-will-retail-ipo-participation-take-a-hit-126121800070_1.html
+2026-12-18,,,IPO & Block Deals,,,,,,Announced,,,,https://www.livemint.com/market/stock-market-news/oyo-shares-hit-20-upper-circuit-on-listing-day-surges-24-from-ipo-price-should-you-buy-book-profits-or-hold-11797583039044.html
+2026-12-18,,,VC / Startup Funding,Consumer / retail,India,₹330 crore,,,Announced,,,,https://www.livemint.com/companies/news/prozo-raises-rs-330-crore-l-catterton-oister-global-11797572643229.html
+2026-12-18,AI call assistant maker TaskGenie,Truecaller,M&A / Control Deals,Technology / AI,,,,,Announced,,,,https://www.thehindubusinessline.com/info-tech/truecaller-to-acquire-ai-call-assistant-maker-taskgenie/article71830365.ece
+2026-12-18,,,M&A / Control Deals,NBFC / financial services,,,,,Announced,,,,https://inc42.com/buzz/not-for-sale-cashfree-rejects-reports-of-paytm-acquisition-talks/
+2026-12-18,,,VC / Startup Funding,,India,$17 Mn,,,Announced,,,,https://inc42.com/buzz/sugar-fit-raises-17-mn-from-bertelsmann-to-expand-diabetes-obesity-care/
+2026-12-18,,,IPO & Block Deals,Consumer / retail,India,₹166,,,Announced,,,,https://inc42.com/buzz/atomberg-lists-at-31-premium-over-ipo-price-on-nse/
+2026-12-18,,,IPO & Block Deals,,India,₹425,,,Subscribed,,,,https://www.thehindubusinessline.com/markets/sillverton-industries-ipo-subscribed-4-times-svatantra-microfin-issue-crosses-1x-on-final-day/article71830306.ece
+2026-12-18,,,IPO & Block Deals,,India,,,,Announced,,,,https://www.business-standard.com/finance/news/fee-squeeze-leaves-bankers-with-little-to-cheer-amid-india-s-ipo-boom-126121800308_1.html
+2026-12-18,,,IPO & Block Deals,,India,₹250 crore,,,Announced,,,,https://www.business-standard.com/companies/news/juniper-hotels-approves-up-to-250-crore-fundraise-via-qip-names-cfo-126121800635_1.html
+2026-12-18,,PC Jeweller,PE & Growth Equity,Consumer / retail,India,₹750 crore,,,Announced,,,,https://www.business-standard.com/companies/news/pc-jeweller-to-invest-up-to-750-crore-in-subsidiary-for-new-jewellery-line-126121800571_1.html
