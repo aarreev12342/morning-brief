@@ -1,6 +1,4 @@
 date,company,investor,deal_type,sector,geography,deal_value,stake,valuation,stage,use_of_proceeds,strategic_rationale,exit_route,source_url
-2026-11-25,,,IPO & Block Deals,Energy / power,India,,,,Announced,,,,https://www.livemint.com/market/ipo/nlc-india-renewables-ipo-big-growth-pipeline-but-key-risks-remain-11795516359857.html
-2026-11-25,,,M&A / Control Deals,NBFC / financial services,,$3.2 trillion,,,Rumor,,,,https://www.livemint.com/companies/news/spacextesla-merger-elon-musk-s-companies-assemble-teams-to-discuss-biggest-ever-3-2-trillion-deal-11795572495864.html
 2026-11-25,chipmaker Nvidia,,PE & Growth Equity,,,,,,Announced,,,,https://www.livemint.com/companies/news/maybe-i-should-do-it-donald-trump-on-us-government-taking-a-stake-in-chipmaker-nvidia-11795577763442.html
 2026-11-24,WeFast To Expand Into Intra-City Deliveries,Shadowfax,M&A / Control Deals,,India,₹23.3 Cr,,,Announced,,,,https://inc42.com/buzz/shadowfax-to-acquire-wefast-to-expand-into-intra-city-deliveries/
 2026-11-25,,Strata,PE & Growth Equity,Real estate,India,Rs 250 cr,,,Announced,,,,https://economictimes.indiatimes.com/industry/services/property-/-cstruction/strata-to-invest-rs-250-crore-in-real-estate-platform-reserve/articleshow/136149879.cms
@@ -399,3 +397,5 @@ date,company,investor,deal_type,sector,geography,deal_value,stake,valuation,stag
 2026-12-20,College Vidya,[Update] PhysicsWallah,PE & Growth Equity,,India,₹60 Cr,30%,,Announced,,,,https://inc42.com/buzz/physicswallah-to-buy-stakes-in-college-vidya-teamlease-edtech-for-%e2%82%b9134-cr/
 2026-12-20,,,M&A / Control Deals,Healthcare / pharma,India,,,,Rumor,,,,https://www.business-standard.com/markets/stock-market-news/markets-stock-market-sun-pharma-share-price-organon-acquisition-revenue-cost-synergies-126122000055_1.html
 2026-12-19,70% stake,Aurobindo Pharma,PE & Growth Equity,Healthcare / pharma,,$115.5 million,70%,,Announced,,,,https://www.business-standard.com/companies/news/aurobindo-pharma-buys-70-stake-in-us-supplements-firm-for-115-5-million-126121900234_1.html
+2026-12-20,,,IPO & Block Deals,,India,"₹10,000 crore",,,Rumor,,,,https://www.thehindubusinessline.com/markets/msedcl-plans-10000-crore-ipo-by-march-end-proceeds-to-be-used-for-debt-reduction/article71837544.ece
+2026-12-20,,,M&A / Control Deals,,India,"Rs 1,000 crore",,,Rumor,,,,https://www.business-standard.com/companies/news/igi-eyes-more-acquisitions-after-agl-deal-raises-fy27-guidance-126122000299_1.html
