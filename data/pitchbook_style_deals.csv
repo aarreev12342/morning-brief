@@ -1,8 +1,4 @@
 date,company,investor,deal_type,sector,geography,deal_value,stake,valuation,stage,use_of_proceeds,strategic_rationale,exit_route,source_url
-2026-11-25,,,IPO & Block Deals,Healthcare / pharma,India,,,,Announced,,,,https://www.business-standard.com/markets/news/block-deal-impact-piramal-pharma-down-7-on-trades-of-100-mn-shares-on-bse-126112500295_1.html
-2026-11-25,,,IPO & Block Deals,,,,,,Announced,,,,https://www.thehindubusinessline.com/companies/chartered-speed-targets-december-ipo-after-iran-war-disruption/article71741286.ece
-2026-11-25,JV,,PE & Growth Equity,,,,43.2%,,Announced,,,,https://www.business-standard.com/markets/news/haldyn-glass-share-price-zooms-10-on-acquiring-heinz-glas-s-stake-in-jv-126112500483_1.html
-2026-11-25,,TVS Motor plans,PE & Growth Equity,,India,"₹2,000 crore",,,Rumor,,,,https://www.business-standard.com/companies/news/tvs-motor-plans-to-invest-2-000-crore-in-tamil-nadu-create-1-000-jobs-126112500502_1.html
 2026-11-25,,,IPO & Block Deals,,,rs,,,Announced,,,,https://www.livemint.com/companies/news/kalyan-krishnamurthy-flipkart-ipo-walmart-11795596685318.html
 2026-11-25,,PepsiCo India,PE & Growth Equity,,India,₹868 crore,,,Announced,,,,https://www.business-standard.com/companies/news/pepsico-india-rs-868-crore-tamil-nadu-snacks-plant-manapparai-126112500587_1.html
 2026-11-25,,,IPO & Block Deals,NBFC / financial services,India,₹1.2 trillion,,,Announced,,,,https://www.business-standard.com/markets/ipo/phonepe-prepares-to-restart-ipo-process-amid-improving-market-conditions-126112500725_1.html
@@ -399,3 +395,7 @@ date,company,investor,deal_type,sector,geography,deal_value,stake,valuation,stag
 2026-12-20,,,VC / Startup Funding,NBFC / financial services,India,"₹60,262 cr",,,Announced,,,,https://www.livemint.com/companies/news/government-raises-rs-60-262-cr-through-disinvestment-in-2026-highest-in-8-years-idbi-bank-sale-emerges-as-biggest-deal-11797775436175.html
 2026-12-20,,,IPO & Block Deals,Energy / power,India,"₹10,000 crore",,,Rumor,,,,https://www.business-standard.com/markets/ipo/india-s-largest-power-discom-msedcl-plans-10-000-crore-ipo-in-march-126122000531_1.html
 2026-12-20,,,IPO & Block Deals,Industrials / infra,India,₹1,,,Rumor,,,,https://www.livemint.com/market/stock-market-news/sebi-to-discuss-rs-1-lakh-sme-ipo-limit-easier-fpi-rules-and-2-other-market-reforms-at-dec-22-board-meet-11797789359047.html
+2026-12-21,,,IPO & Block Deals,,India,,,,Announced,,,,https://www.business-standard.com/companies/news/pernod-ricard-s-indian-subsidiary-confidentially-files-for-ipo-with-sebi-126122100043_1.html
+2026-12-21,,Unbound,PE Fundraising,,India,,,,Announced,,,,https://economictimes.indiatimes.com/tech/startups/shravin-mittals-unbound-to-invest-half-of-new-200-million-fund-in-india/articleshow/136899965.cms
+2026-12-21,,,PE & Growth Equity,,,,,,Rumor,,,,https://www.livemint.com/companies/tata-trusts-to-seek-trustee-charity-commissioner-nod-before-backing-tata-sons-buyback-of-s-p-group-s-part-stake-11797768966535.html
+2026-12-21,,,IPO & Block Deals,Technology / AI,,$1 billion,,,Announced,,,,https://www.business-standard.com/companies/news/companies-start-ups-jungle-ventures-atomberg-ipo-india-ai-deeptech-investment-strategy-126122000289_1.html
