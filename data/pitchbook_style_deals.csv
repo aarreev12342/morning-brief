@@ -1,12 +1,4 @@
 date,company,investor,deal_type,sector,geography,deal_value,stake,valuation,stage,use_of_proceeds,strategic_rationale,exit_route,source_url
-2026-11-30,,,IPO & Block Deals,,India,"₹10,000 crore",,,Rumor,,,,https://www.livemint.com/market/ipo/cultfit-ipo-size-valuation-mutual-funds-11795939836478.html
-2026-11-30,,Ripik.ai raises $14 mn,VC / Startup Funding,Technology / AI,India,$14 mn,,,Announced,,,,https://www.business-standard.com/companies/start-ups/companies-start-ups-ripik-ai-raises-14-million-series-b-gaja-capital-industrial-ai-robotics-126112900349_1.html
-2026-11-30,,,M&A / Control Deals,,,,,,Announced,,,,https://www.livemint.com/companies/news/noel-tata-s-proposals-on-sp-group-and-merger-top-tata-sons-agenda-11795957321261.html
-2026-11-30,,,VC / Startup Funding,,,$75 million,,,Announced,,,,https://www.business-standard.com/companies/start-ups/astrobase-space-technologies-raises-75-million-in-series-a-funding-126112900436_1.html
-2026-11-30,,,PE & Growth Equity,,India,rs,,,Announced,,,,https://economictimes.indiatimes.com/markets/stocks/news/fiis-pare-stakes-in-18-smallcaps-for-4-straight-quarters-but-shares-soar-up-to-98-in-6-months-here-are-the-chart-toppers/slideshow/136280872.cms
-2026-11-30,,,PE & Growth Equity,,India,"₹25,000",,,Announced,,,,https://www.livemint.com/companies/sp-group-asks-tata-sons-for-25-000-crore-buyback-to-allow-stake-sale-inside-shapoor-mistry-s-nov-23-letter-11796010917506.html
-2026-11-30,,,IPO & Block Deals,,India,"₹2,367 cr",,,Announced,,,,https://www.thehindubusinessline.com/markets/stock-markets/itc-hotels-jumps-nearly-8-after-bats-2367-crore-block-deal-exit/article71759841.ece
-2026-11-30,,,IPO & Block Deals,,India,"₹2,367",,,Announced,,,,https://www.business-standard.com/markets/news/itc-hotels-shares-jump-9-as-shares-change-hands-in-2-367-cr-block-deal-126113000189_1.html
 2026-11-30,,,VC / Startup Funding,Technology / AI,,$75 million,,,Announced,,,,https://www.livemint.com/companies/start-ups/astrobase-space-technologies-raises-75-million-series-a-rocket-engine-manufacturing-11795928239929.html
 2026-11-30,,,IPO & Block Deals,,India,"₹1,113 crore",,,IPO Open,,,,https://www.business-standard.com/markets/ipo/integris-medtech-ipo-to-open-on-dec-4-aims-to-raise-up-to-1-113-crore-126113000180_1.html
 2026-11-30,,,IPO & Block Deals,,India,$1 billion,10%,,Announced,,,,https://economictimes.indiatimes.com/markets/ipos/fpos/indias-richest-state-said-to-file-1-billion-utility-ipo-soon/articleshow/136284565.cms
@@ -399,3 +391,11 @@ date,company,investor,deal_type,sector,geography,deal_value,stake,valuation,stag
 2026-12-22,,,IPO & Block Deals,,,,,,Announced,,,,https://www.thehindubusinessline.com/markets/anjali-labtech-ipo-subscription-crosses-102x-so-far-on-final-day/article71844601.ece
 2026-12-22,,,M&A / Control Deals,Technology / AI,,,,,Announced,,,,https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-giants-seek-to-shape-us-rules-ahead-of-democratic-takeover-of-congress/articleshow/136951084.cms
 2026-12-22,,,IPO & Block Deals,,,rs,,,Rumor,,,,https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/akasa-air-eyes-new-jet-order-within-two-years-india-ipo-by-2030-spicejet-boeing-airbus-indigo-air-india-spicejet/articleshow/136936277.cms
+2026-12-22,,,IPO & Block Deals,Industrials / infra,India,,,,Announced,,,,https://www.livemint.com/market/ipo/sebi-to-examine-fund-managers-compliance-with-mutual-fund-rules-in-sagar-defence-ipo-11797949089342.html
+2026-12-22,,,IPO & Block Deals,,India,₹1,,,Announced,,,,https://inc42.com/buzz/sebi-halves-minimum-sme-ipo-application-size-to-%e2%82%b91-lakh/
+2026-12-22,,,IPO & Block Deals,,,,,,Announced,,,,https://inc42.com/buzz/bluegreen-ventures-makes-first-fund-investment-in-battery-smart/
+2026-12-22,,,IPO & Block Deals,,,,,,Announced,,,,https://www.thehindubusinessline.com/markets/stock-markets/anjali-labtech-ipo-subscription-crosses-102x-so-far-on-final-day/article71844601.ece
+2026-12-22,,,VC / Startup Funding,,India,₹15 crore,,,Rumor,,,,https://www.business-standard.com/companies/news/mainrose-raises-15-crore-in-seed-funding-round-led-by-unilever-ventures-126122201398_1.html
+2026-12-22,,,IPO & Block Deals,,India,₹200 crore,,,Subscribed,,,,https://www.business-standard.com/companies/news/allianz-jio-reinsurance-raises-200-crore-from-jv-partners-via-rights-issue-126122201366_1.html
+2026-12-22,,,PE & Growth Equity,,India,₹600 crore,,,Announced,,,,https://www.business-standard.com/companies/news/zee-promoter-stake-rises-to-4-28-from-3-99-after-600-crore-share-buyback-126122201281_1.html
+2026-12-22,Sprng Energy,,M&A / Control Deals,Energy / power,India,"₹17,200 crore",,,Announced,,,,https://www.business-standard.com/companies/news/aditya-birla-group-completes-17-200-crore-acquisition-of-sprng-energy-126122201228_1.html
