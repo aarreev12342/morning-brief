@@ -1,8 +1,4 @@
 date,company,investor,deal_type,sector,geography,deal_value,stake,valuation,stage,use_of_proceeds,strategic_rationale,exit_route,source_url
-2026-11-30,,,VC / Startup Funding,Technology / AI,,$75 million,,,Announced,,,,https://www.livemint.com/companies/start-ups/astrobase-space-technologies-raises-75-million-series-a-rocket-engine-manufacturing-11795928239929.html
-2026-11-30,,,IPO & Block Deals,,India,"₹1,113 crore",,,IPO Open,,,,https://www.business-standard.com/markets/ipo/integris-medtech-ipo-to-open-on-dec-4-aims-to-raise-up-to-1-113-crore-126113000180_1.html
-2026-11-30,,,IPO & Block Deals,,India,$1 billion,10%,,Announced,,,,https://economictimes.indiatimes.com/markets/ipos/fpos/indias-richest-state-said-to-file-1-billion-utility-ipo-soon/articleshow/136284565.cms
-2026-11-30,,,IPO & Block Deals,,,,,,Announced,,,,https://economictimes.indiatimes.com/wealth/invest/ipo-shareholder-quota-better-odds-but-dont-buy-the-parent-just-to-qualify/articleshow/136237363.cms
 2026-11-30,,,IPO & Block Deals,Energy / power,,$1 bn,10%,,Rumor,,,,https://www.business-standard.com/markets/ipo/maharashtra-power-utility-msedcl-likely-to-file-1-bn-ipo-papers-this-week-126113000316_1.html
 2026-11-30,Additional 20% Stake,Marico,PE & Growth Equity,Consumer / retail,India,₹114 Cr,20%,,Announced,,,,https://inc42.com/buzz/marico-buys-additional-20-stake-in-cosmix-wellness-for-%e2%82%b9114-cr/
 2026-11-30,,,IPO & Block Deals,,India,"₹1,113 cr",,,IPO Open,,,,https://www.thehindubusinessline.com/markets/stock-markets/integris-medtech-ipo-to-open-on-dec-4-aims-to-raise-up-to-1113-cr/article71759733.ece
@@ -399,3 +395,7 @@ date,company,investor,deal_type,sector,geography,deal_value,stake,valuation,stag
 2026-12-22,,,IPO & Block Deals,,India,₹200 crore,,,Subscribed,,,,https://www.business-standard.com/companies/news/allianz-jio-reinsurance-raises-200-crore-from-jv-partners-via-rights-issue-126122201366_1.html
 2026-12-22,,,PE & Growth Equity,,India,₹600 crore,,,Announced,,,,https://www.business-standard.com/companies/news/zee-promoter-stake-rises-to-4-28-from-3-99-after-600-crore-share-buyback-126122201281_1.html
 2026-12-22,Sprng Energy,,M&A / Control Deals,Energy / power,India,"₹17,200 crore",,,Announced,,,,https://www.business-standard.com/companies/news/aditya-birla-group-completes-17-200-crore-acquisition-of-sprng-energy-126122201228_1.html
+2026-12-23,,,VC / Startup Funding,Industrials / infra,India,₹460 crore,,,Announced,,,,https://www.business-standard.com/companies/news/hocco-raises-460-crore-from-sofina-targets-pan-india-presence-by-2028-126122201232_1.html
+2026-12-22,,,IPO & Block Deals,,India,"₹4,000 crore",,,Announced,,,,https://www.thehindubusinessline.com/markets/stock-markets/sebi-halves-sme-ipo-entry-size-allows-trading-in-single-shares/article71845605.ece
+2026-12-22,,,IPO & Block Deals,NBFC / financial services,India,₹8.24 Cr,,,Announced,,,,https://inc42.com/buzz/acko-faces-%e2%82%b98-24-cr-claim-from-coverfox-ahead-of-ipo/
+2026-12-23,,,IPO & Block Deals,,India,"₹2,500 crore",,,Rumor,,,,https://www.business-standard.com/companies/news/oyo-parent-prism-moves-to-repay-2-500-crore-debt-using-ipo-proceeds-126122300150_1.html
