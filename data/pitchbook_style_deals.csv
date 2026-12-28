@@ -1,8 +1,4 @@
 date,company,investor,deal_type,sector,geography,deal_value,stake,valuation,stage,use_of_proceeds,strategic_rationale,exit_route,source_url
-2026-12-01,,,IPO & Block Deals,,,$593 million,,,Announced,,,,https://www.livemint.com/market/stock-market-news/lenskart-paytm-meesho-set-to-see-block-deals-worth-593-mn-as-investors-cashin-11796133273453.html
-2026-12-01,,,PE & Growth Equity,Industrials / infra,India,"₹28,000 crore",,,Announced,,,,https://www.business-standard.com/companies/news/tata-steel-reworks-apl-apollo-deal-drops-asset-transfer-trims-stake-buy-126120101338_1.html
-2026-12-01,,,IPO & Block Deals,Technology / AI,India,₹166,,,Announced,,,,https://www.business-standard.com/markets/news/mtar-technologies-zooms-20-travelstack-tech-ipo-priced-at-166-175-share-126120101417_1.html
-2026-12-01,,,Debt / Restructuring,Consumer / retail,,,,,Announced,,,,https://www.business-standard.com/companies/news/devyani-international-sapphire-foods-file-merger-application-with-nclt-126120101394_1.html
 2026-12-02,,,PE & Growth Equity,,,,1.98%,,Rumor,,,,https://www.thehindubusinessline.com/markets/stock-markets/paytm-founder-vijay-shekhar-sharmas-resilient-plans-to-sell-up-to-198-stake/article71766196.ece
 2026-12-02,30% stake,Physicswallah,PE & Growth Equity,,India,Rs 60 crore,30%,,Announced,,,,https://www.business-standard.com/education/news/physicswallah-to-buy-30-stake-in-college-vidya-51-in-teamlease-edtech-126120200042_1.html
 2026-12-02,,,M&A / Control Deals,,,,,,Rumor,,,,https://economictimes.indiatimes.com/markets/us-stocks/news/nasdaq-listing-can-zip-unlock-value-through-us-business-demerger/slideshow/136360550.cms
@@ -399,3 +395,7 @@ date,company,investor,deal_type,sector,geography,deal_value,stake,valuation,stag
 2026-12-26,,,IPO & Block Deals,Technology / AI,,$500 billion,,,Rumor,,,,https://www.livemint.com/companies/news/why-masayoshi-sons-500-billion-data-center-bet-is-getting-tested-by-unit-ipo-pause-11798280842896.html
 2026-12-27,,,Debt / Restructuring,Industrials / infra,,,,,Announced,,,,https://www.livemint.com/companies/merger-news-tata-steel-receives-nclt-order-copy-approving-neelachal-ispat-merger-with-itself-11798341247023.html
 2026-12-27,controlling stake,Japan's SMFG set,M&A / Control Deals,NBFC / financial services,India,"₹74,000 crore",,,Announced,,,,https://www.livemint.com/money/japans-smfg-set-to-acquire-controlling-stake-in-yes-bank-in-74-000-crore-deal-board-meeting-on-december-30-11798383376446.html
+2026-12-28,opportunity or exit?,,IPO & Block Deals,,India,₹100,,,Announced,,,,https://www.livemint.com/market/stock-market-news/svatantra-microfin-shares-fall-10-to-crack-below-ipo-price-hit-52-week-low-is-this-a-buy-opportunity-or-exit-11798433555288.html
+2026-12-28,,,IPO & Block Deals,,India,"₹1,100",,,Subscribed,,,,https://www.thehindubusinessline.com/markets/anjali-labtech-share-price-anjali-labtech-ipo-listing-live-updates-dec-28/article71852762.ece
+2026-12-28,,,IPO & Block Deals,,India,₹435,,,Announced,,,,https://www.business-standard.com/markets/news/oswal-cables-ipo-brokerages-mixed-on-435-cr-issue-check-key-details-126122800146_1.html
+2026-12-28,,,M&A / Control Deals,,,,,,Announced,,,,https://economictimes.indiatimes.com/wealth/legal/will/grandson-rights-grandfather-property-india/slideshow/137096560.cms
