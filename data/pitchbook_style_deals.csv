@@ -1,8 +1,4 @@
 date,company,investor,deal_type,sector,geography,deal_value,stake,valuation,stage,use_of_proceeds,strategic_rationale,exit_route,source_url
-2026-12-02,,,PE & Growth Equity,,,,1.98%,,Rumor,,,,https://www.thehindubusinessline.com/markets/stock-markets/paytm-founder-vijay-shekhar-sharmas-resilient-plans-to-sell-up-to-198-stake/article71766196.ece
-2026-12-02,30% stake,Physicswallah,PE & Growth Equity,,India,Rs 60 crore,30%,,Announced,,,,https://www.business-standard.com/education/news/physicswallah-to-buy-30-stake-in-college-vidya-51-in-teamlease-edtech-126120200042_1.html
-2026-12-02,,,M&A / Control Deals,,,,,,Rumor,,,,https://economictimes.indiatimes.com/markets/us-stocks/news/nasdaq-listing-can-zip-unlock-value-through-us-business-demerger/slideshow/136360550.cms
-2026-12-02,,,IPO & Block Deals,,,$429 million,,,Announced,,,,https://www.livemint.com/companies/news/vedanta-coppertech-leadership-exits-after-delayed-us-ipo-11796147373279.html
 2026-12-02,,,M&A / Control Deals,,India,₹650 crore,,,Announced,,,,https://www.livemint.com/companies/samara-capital-norwest-acquire-majority-stake-dp-chocolates-11796179579757.html
 2026-12-02,,,IPO & Block Deals,,India,₹800 crore,,,Announced,,,,https://www.business-standard.com/markets/news/ipo-review-firstcry-backed-swara-baby-gets-thumbs-up-from-brokerages-126120200159_1.html
 2026-12-02,,,PE & Growth Equity,,India,"₹1,731",,,Announced,,,,https://inc42.com/buzz/paytm-shares-fall-4-6-after-vijay-shekhar-sharma-owned-entity-proposes-stake-sale/
@@ -399,3 +395,7 @@ date,company,investor,deal_type,sector,geography,deal_value,stake,valuation,stag
 2026-12-28,,,IPO & Block Deals,,India,"₹1,100",,,Subscribed,,,,https://www.thehindubusinessline.com/markets/anjali-labtech-share-price-anjali-labtech-ipo-listing-live-updates-dec-28/article71852762.ece
 2026-12-28,,,IPO & Block Deals,,India,₹435,,,Announced,,,,https://www.business-standard.com/markets/news/oswal-cables-ipo-brokerages-mixed-on-435-cr-issue-check-key-details-126122800146_1.html
 2026-12-28,,,M&A / Control Deals,,,,,,Announced,,,,https://economictimes.indiatimes.com/wealth/legal/will/grandson-rights-grandfather-property-india/slideshow/137096560.cms
+2026-12-28,,,IPO & Block Deals,,India,Rs 1.97,,,Announced,,,,https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-mobilisation-hits-record-rs-1-97-lakh-cr-in-2026-rs-3-56-lakh-cr-in-pipeline-for-2027/articleshow/137098601.cms
+2026-12-27,,,PE & Growth Equity,NBFC / financial services,,,,,Announced,,,,https://www.business-standard.com/companies/news/yes-bank-board-to-weigh-equity-fundraise-amid-reports-of-smbc-stake-hike-126122700650_1.html
+2026-12-28,,,VC / Startup Funding,,India,$2.4 Mn,,,Announced,,,,https://inc42.com/buzz/kleenest-raised-2-4-mn-to-expand-homecare-portfolio/
+2026-12-28,,,VC / Startup Funding,NBFC / financial services,,$80 million,,,Announced,,,,https://www.business-standard.com/companies/news/equitas-sfb-raises-80-million-50-million-ifc-funding-mse-lending-126122800444_1.html
