@@ -1,7 +1,4 @@
 date,company,investor,deal_type,sector,geography,deal_value,stake,valuation,stage,use_of_proceeds,strategic_rationale,exit_route,source_url
-2026-12-02,,,M&A / Control Deals,,India,₹650 crore,,,Announced,,,,https://www.livemint.com/companies/samara-capital-norwest-acquire-majority-stake-dp-chocolates-11796179579757.html
-2026-12-02,,,IPO & Block Deals,,India,₹800 crore,,,Announced,,,,https://www.business-standard.com/markets/news/ipo-review-firstcry-backed-swara-baby-gets-thumbs-up-from-brokerages-126120200159_1.html
-2026-12-02,,,PE & Growth Equity,,India,"₹1,731",,,Announced,,,,https://inc42.com/buzz/paytm-shares-fall-4-6-after-vijay-shekhar-sharma-owned-entity-proposes-stake-sale/
 2026-12-02,,,PE & Growth Equity,Healthcare / pharma,,,,,Announced,,,,https://www.business-standard.com/markets/news/emcure-pharma-shares-tank-5-as-promoters-plan-stake-sales-via-open-market-126120200288_1.html
 2026-12-02,,,VC / Startup Funding,,India,$5 Mn,,,Announced,,,,https://inc42.com/buzz/baaz-bikes-raises-5-mn-to-expand-into-mumbai-bengaluru/
 2026-12-02,,,PE & Growth Equity,,India,,,,Announced,,,,https://www.thehindubusinessline.com/markets/stock-markets/accel-sells-70-lakh-swiggy-shares-cuts-stake-to-223-per-cent/article71768208.ece
@@ -399,3 +396,6 @@ date,company,investor,deal_type,sector,geography,deal_value,stake,valuation,stag
 2026-12-27,,,PE & Growth Equity,NBFC / financial services,,,,,Announced,,,,https://www.business-standard.com/companies/news/yes-bank-board-to-weigh-equity-fundraise-amid-reports-of-smbc-stake-hike-126122700650_1.html
 2026-12-28,,,VC / Startup Funding,,India,$2.4 Mn,,,Announced,,,,https://inc42.com/buzz/kleenest-raised-2-4-mn-to-expand-homecare-portfolio/
 2026-12-28,,,VC / Startup Funding,NBFC / financial services,,$80 million,,,Announced,,,,https://www.business-standard.com/companies/news/equitas-sfb-raises-80-million-50-million-ifc-funding-mse-lending-126122800444_1.html
+2026-12-29,,Electrical equipment makers,PE & Growth Equity,,,$4 billion,,,Announced,,,,https://economictimes.indiatimes.com/industry/indl-goods/svs/engineering/electrical-equipment-makers-to-invest-4-billion-in-capacity-expansion/articleshow/137120182.cms
+2026-12-28,,,IPO & Block Deals,,,,,,Announced,,,,https://www.livemint.com/companies/news/tata-trusts-given-january-15-deadline-to-end-feud-as-tata-sons-agm-chandrasekaran-s-term-and-ipo-hang-in-balance-11798468484301.html
+2026-12-28,,,IPO & Block Deals,NBFC / financial services,India,₹1.97,,,Announced,,,,https://www.business-standard.com/markets/ipo/ipo-mobilisation-hits-1-97-trn-in-2026-3-56-trn-in-pipeline-for-2027-126122800245_1.html
