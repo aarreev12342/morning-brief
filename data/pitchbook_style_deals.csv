@@ -1,11 +1,4 @@
 date,company,investor,deal_type,sector,geography,deal_value,stake,valuation,stage,use_of_proceeds,strategic_rationale,exit_route,source_url
-2026-12-02,,,PE & Growth Equity,Healthcare / pharma,,,,,Announced,,,,https://www.business-standard.com/markets/news/emcure-pharma-shares-tank-5-as-promoters-plan-stake-sales-via-open-market-126120200288_1.html
-2026-12-02,,,VC / Startup Funding,,India,$5 Mn,,,Announced,,,,https://inc42.com/buzz/baaz-bikes-raises-5-mn-to-expand-into-mumbai-bengaluru/
-2026-12-02,,,PE & Growth Equity,,India,,,,Announced,,,,https://www.thehindubusinessline.com/markets/stock-markets/accel-sells-70-lakh-swiggy-shares-cuts-stake-to-223-per-cent/article71768208.ece
-2026-12-02,,,PE & Growth Equity,,,,,,Rumor,,,,https://economictimes.indiatimes.com/industry/cons-products/food/indias-devyani-in-talks-to-buy-stake-in-malaysian-kfc-pizza-hut-operator-qsr-brands/articleshow/136365441.cms
-2026-12-02,,,IPO & Block Deals,Technology / AI,,,,,Announced,,,,https://www.livemint.com/market/stock-market-news/ipo-lock-in-expiry-esds-purple-style-rentomojo-and-more-anchor-lock-ins-ends-for-these-18-stocks-by-dec-15-list-11796205724260.html
-2026-12-02,,,IPO & Block Deals,,India,₹170 cr,,,Announced,,,,https://www.livemint.com/market/ipo/encube-ethicals-ipo-ace-investors-rk-damani-amansa-enam-tarun-jain-invests-170-cr-in-pre-ipo-round-details-here-11796199096104.html
-2026-12-02,,,IPO & Block Deals,,India,"₹6,000 crore",,,Announced,,,,https://www.livemint.com/companies/start-ups/lifelong-online-ipo-rs-6000-crore-valuation-sunil-munjal-11796191005833.html
 2026-12-02,,,IPO & Block Deals,Technology / AI,India,$75.2 Mn,,,Announced,,,,https://inc42.com/buzz/anthropics-cfo-krishna-rao-nets-75-2-mn-in-post-ipo-share-sale/
 2026-12-02,,,VC / Startup Funding,,India,$6 Mn,,,Announced,,,,https://inc42.com/buzz/d2c-perfume-brand-secret-alchemist-raises-6-mn-to-expand-distribution/
 2026-12-02,,,PE & Growth Equity,,India,₹250 Cr,,,Announced,,,,https://inc42.com/buzz/kae-capital-offloads-zetwerk-shares-worth-%e2%82%b9250-cr/
@@ -399,3 +392,10 @@ date,company,investor,deal_type,sector,geography,deal_value,stake,valuation,stag
 2026-12-29,,Electrical equipment makers,PE & Growth Equity,,,$4 billion,,,Announced,,,,https://economictimes.indiatimes.com/industry/indl-goods/svs/engineering/electrical-equipment-makers-to-invest-4-billion-in-capacity-expansion/articleshow/137120182.cms
 2026-12-28,,,IPO & Block Deals,,,,,,Announced,,,,https://www.livemint.com/companies/news/tata-trusts-given-january-15-deadline-to-end-feud-as-tata-sons-agm-chandrasekaran-s-term-and-ipo-hang-in-balance-11798468484301.html
 2026-12-28,,,IPO & Block Deals,NBFC / financial services,India,₹1.97,,,Announced,,,,https://www.business-standard.com/markets/ipo/ipo-mobilisation-hits-1-97-trn-in-2026-3-56-trn-in-pipeline-for-2027-126122800245_1.html
+2026-12-29,,,Debt / Restructuring,NBFC / financial services,India,$1 billion,,,Rumor,,,,https://economictimes.indiatimes.com/markets/bonds/union-bank-of-india-eyes-1-billion-infrastructure-bond-sale-bankers-say/articleshow/137126908.cms
+2026-12-29,,,IPO & Block Deals,Consumer / retail,India,₹25 crore,,,Announced,,,,https://www.business-standard.com/markets/news/pngs-reva-diamond-jewellery-shares-skyrocket-17-on-25-crore-block-deal-126122900335_1.html
+2026-12-29,DifGen Pharma,,PE & Growth Equity,Healthcare / pharma,India,$175 mn,,,Rumor,,,,https://www.livemint.com/companies/news/platinum-equity-difgen-pharmaceuticals-175-million-deal-11798519256473.html
+2026-12-29,,,IPO & Block Deals,Consumer / retail,,,,,Rumor,,,,https://www.livemint.com/companies/more-retail-turns-to-quick-commerce-for-growth-11798451862274.html
+2026-12-29,,,IPO & Block Deals,Technology / AI,,,,,Announced,,,,https://inc42.com/buzz/microsoft-backed-fareye-files-drhp-for-ofs-only-ipo/
+2026-12-29,,,PE & Growth Equity,NBFC / financial services,,,,,Announced,,,,https://www.thehindubusinessline.com/markets/stock-markets/yes-bank-slips-after-rally-on-smfg-stake-reports/article71867645.ece
+2026-12-29,,,M&A / Control Deals,Industrials / infra,,,,,Announced,,,,https://www.thehindubusinessline.com/economy/logistics/vizhinjam-port-gets-dedicated-land-acquisition-unit-to-fast-track-projects/article71864773.ece
