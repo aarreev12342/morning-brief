@@ -1,10 +1,4 @@
 date,company,investor,deal_type,sector,geography,deal_value,stake,valuation,stage,use_of_proceeds,strategic_rationale,exit_route,source_url
-2026-12-02,,,IPO & Block Deals,Technology / AI,India,$75.2 Mn,,,Announced,,,,https://inc42.com/buzz/anthropics-cfo-krishna-rao-nets-75-2-mn-in-post-ipo-share-sale/
-2026-12-02,,,VC / Startup Funding,,India,$6 Mn,,,Announced,,,,https://inc42.com/buzz/d2c-perfume-brand-secret-alchemist-raises-6-mn-to-expand-distribution/
-2026-12-02,,,PE & Growth Equity,,India,₹250 Cr,,,Announced,,,,https://inc42.com/buzz/kae-capital-offloads-zetwerk-shares-worth-%e2%82%b9250-cr/
-2026-12-02,,,M&A / Control Deals,Healthcare / pharma,India,"₹2,244.10",,,Announced,,,,https://www.thehindubusinessline.com/markets/emcure-pharma-shares-down-460-as-promoters-to-divest-stake-to-meet-mps-requirement/article71768522.ece
-2026-12-02,Adani Enterprises to 3.35% by offloading 2,,PE & Growth Equity,,,,,,Announced,,,,https://www.livemint.com/market/stock-market-news/usbased-fpi-gqg-partners-trims-stake-in-adani-enterprises-to-3-35-by-offloading-2-674-700-company-shares-details-here-11796210739792.html
-2026-12-02,,"Accenture, Jio Platforms",PE & Growth Equity,Technology / AI,,$480 million,,,Announced,,,,https://www.business-standard.com/companies/news/accenture-jio-platforms-to-invest-480-million-in-enterprise-ai-venture-126120200829_1.html
 2026-12-02,,,IPO & Block Deals,,,,1.98%,,Rumor,,,,https://www.livemint.com/market/paytm-stake-sale-vijay-shekhar-sharma-resilient-to-offload-1-98-per-cent-in-block-deal-antfin-continues-to-pare-exposure-11796217367047.html
 2026-12-02,Happiest Minds,,M&A / Control Deals,,,,,,Announced,,,,https://www.business-standard.com/companies/news/cci-clears-itc-infotech-s-acquisition-of-happiest-minds-merger-plan-126120201149_1.html
 2026-12-02,,,PE & Growth Equity,Technology / AI,India,"₹3,700 Cr",,,Announced,,,,https://inc42.com/buzz/softbank-mints-over-%e2%82%b93700-cr-from-meesho-lenskart-stake-sale/
@@ -396,6 +390,12 @@ date,company,investor,deal_type,sector,geography,deal_value,stake,valuation,stag
 2026-12-29,,,IPO & Block Deals,Consumer / retail,India,₹25 crore,,,Announced,,,,https://www.business-standard.com/markets/news/pngs-reva-diamond-jewellery-shares-skyrocket-17-on-25-crore-block-deal-126122900335_1.html
 2026-12-29,DifGen Pharma,,PE & Growth Equity,Healthcare / pharma,India,$175 mn,,,Rumor,,,,https://www.livemint.com/companies/news/platinum-equity-difgen-pharmaceuticals-175-million-deal-11798519256473.html
 2026-12-29,,,IPO & Block Deals,Consumer / retail,,,,,Rumor,,,,https://www.livemint.com/companies/more-retail-turns-to-quick-commerce-for-growth-11798451862274.html
-2026-12-29,,,IPO & Block Deals,Technology / AI,,,,,Announced,,,,https://inc42.com/buzz/microsoft-backed-fareye-files-drhp-for-ofs-only-ipo/
+2026-12-29,,,IPO & Block Deals,Technology / AI,India,,,,Announced,,,,https://inc42.com/buzz/microsoft-backed-fareye-files-drhp-for-ofs-only-ipo/
 2026-12-29,,,PE & Growth Equity,NBFC / financial services,,,,,Announced,,,,https://www.thehindubusinessline.com/markets/stock-markets/yes-bank-slips-after-rally-on-smfg-stake-reports/article71867645.ece
 2026-12-29,,,M&A / Control Deals,Industrials / infra,,,,,Announced,,,,https://www.thehindubusinessline.com/economy/logistics/vizhinjam-port-gets-dedicated-land-acquisition-unit-to-fast-track-projects/article71864773.ece
+2026-12-29,,,PE & Growth Equity,,,$2 billion,,,Announced,,,,https://www.livemint.com/market/saudi-prince-alwaleed-s-kingdom-holding-sells-2-billion-in-global-stocks-trims-stakes-in-meta-uber-citigroup-11798540623946.html
+2026-12-29,Majority Stake,PhysicsWallah,M&A / Control Deals,,,,65.85%,,Announced,,,,https://inc42.com/buzz/physicswallah-to-acquire-majority-stake-in-smartschool/
+2026-12-29,,,VC / Startup Funding,Technology / AI,,$840 million,,,Announced,,,,https://www.thehindubusinessline.com/info-tech/ant-group-founded-ai-firm-robbyantraises-840-million-in-funding-round/article71867858.ece
+2026-12-29,,,M&A / Control Deals,Energy / power,,rs,,,Announced,,,,https://economictimes.indiatimes.com/industry/energy/oil-gas/trumps-venezuela-takeover-who-is-pocketing-the-spoils-of-regime-change/articleshow/137138131.cms
+2026-12-29,,,M&A / Control Deals,,,,,,Announced,,,,https://economictimes.indiatimes.com/industry/transportation/roadways/gadkaris-two-bills-on-highway-land-acquisition-and-traffic-violations-sent-to-parliamentary-panel/articleshow/137136383.cms
+2026-12-29,,,PE & Growth Equity,,,,,,Announced,,,,https://www.thehindubusinessline.com/economy/agri-business/key-rabi-zaid-crops-at-stake-as-413-indian-reservoirs-are-half-empty/article71869016.ece
