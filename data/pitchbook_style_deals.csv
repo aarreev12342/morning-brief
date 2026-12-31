@@ -1,9 +1,4 @@
 date,company,investor,deal_type,sector,geography,deal_value,stake,valuation,stage,use_of_proceeds,strategic_rationale,exit_route,source_url
-2026-12-03,,,M&A / Control Deals,,,$475,,,Announced,,,,https://www.livemint.com/market/stock-market-news/teslaspacex-merger-stonex-maintains-buy-rating-sets-475-target-as-deal-talks-gather-momentum-report-11796289094621.html
-2026-12-03,stakes,Edtech deals: Physicswallah,M&A / Control Deals,,India,₹134 crore,,,Announced,,,,https://www.livemint.com/companies/news/edtech-deals-physicswallah-to-acquire-stakes-in-college-vidya-teamlease-edtech-for-over-rs-134-crore-11796294394713.html
-2026-12-03,,,IPO & Block Deals,NBFC / financial services,India,₹76.9 Cr,,,Announced,,,,https://inc42.com/buzz/razorpay-hit-by-cybersecurity-incidents-involving-%e2%82%b976-9-cr-ahead-of-ipo/
-2026-12-03,,,VC / Startup Funding,,India,$5.7 Mn,,,Announced,,,,https://inc42.com/buzz/exclusive-former-nazara-absolute-sports-execs-gaming-startup-metamob-raises-5-7-mn/
-2026-12-03,DFLY International To Expand Into Aviation,Emversity,M&A / Control Deals,,,,,,Announced,,,,https://inc42.com/buzz/emversity-acquires-dfly-international-to-expand-into-aviation-hospitality-skilling/
 2026-12-03,,,IPO & Block Deals,,India,,,,Announced,,,,https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-irregularities-in-the-ipo-of-v-marc-india-limited_106043.html
 2026-12-03,,,IPO & Block Deals,,India,Rs 7,,,Announced,,,,https://economictimes.indiatimes.com/markets/stocks/news/v-marc-india-10-others-pay-rs-7-cr-to-settle-sebi-case-over-alleged-ipo-irregularities/articleshow/136420691.cms
 2026-12-03,,,IPO & Block Deals,Technology / AI,India,₹298 Cr,,,Announced,,,,https://inc42.com/buzz/travelstack-raises-%e2%82%b9298-cr-from-anchor-investors-ahead-of-ipo/
@@ -399,3 +394,8 @@ date,company,investor,deal_type,sector,geography,deal_value,stake,valuation,stag
 2026-12-30,,,PE & Growth Equity,Technology / AI,India,$12.9,,,Announced,,,,https://www.livemint.com/companies/people/from-infosys-intern-in-bengaluru-to-hugging-face-co-founder-now-his-ai-startup-clinched-12-9b-buyout-from-nvidia-11798650007328.html
 2026-12-30,,,VC / Startup Funding,NBFC / financial services,India,$2.24,,,Announced,,,,https://inc42.com/startups/fintech-ai-corner-nearly-40-of-indias-startup-funding-in-2026/
 2026-12-31,,,IPO & Block Deals,,India,,,,Announced,,,,https://inc42.com/buzz/bengaluru-retains-startup-funding-crown-in-2026-mumbai-leads-ipos/
+2026-12-31,,,IPO & Block Deals,,India,Rs 1,,,Announced,,,,https://economictimes.indiatimes.com/markets/stocks/news/sebi-overhauls-sme-ipo-framework-minimum-application-size-cut-to-rs-1-lakh/articleshow/137199366.cms
+2026-12-31,,,M&A / Control Deals,,India,₹2,,,Announced,,,,https://www.livemint.com/companies/people/meet-mira-kulkarni-who-started-forest-essentials-with-rs-2-lakh-at-45-now-acquired-by-est-e-lauder-11798713069509.html
+2026-12-31,,,VC / Startup Funding,,India,,,,Announced,,,,https://inc42.com/buzz/beyond-the-big-three-hyderabad-bucks-startup-funding-slowdown-in-2026/
+2026-12-31,,,VC / Startup Funding,,India,$2.5 Mn,,,Announced,,,,https://inc42.com/buzz/tradomate-raises-2-5-mn-to-build-broking-business/
+2026-12-30,,,IPO & Block Deals,NBFC / financial services,India,Rs 11.3 crore,,,Announced,,,,https://economictimes.indiatimes.com/tech/startups/nexus-ventures-qualcomm-backed-moveinsync-technology-solutions-files-ipo-papers/articleshow/137162284.cms
