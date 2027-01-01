@@ -1,6 +1,4 @@
 date,company,investor,deal_type,sector,geography,deal_value,stake,valuation,stage,use_of_proceeds,strategic_rationale,exit_route,source_url
-2026-12-03,,,IPO & Block Deals,,,,,,Rumor,,,,https://economictimes.indiatimes.com/news/company/corporate-trends/tata-sons-creates-ipo-taskforce-to-list-in-the-second-half-of-2027-noel-tata-saurabh-agrawal-ankur-verma/articleshow/136422358.cms
-2026-12-04,,,IPO & Block Deals,NBFC / financial services,India,$1 billion,,,Announced,,,,https://economictimes.indiatimes.com/markets/ipos/fpos/kkr-backed-incred-holdings-seeks-1-billion-valuation-in-india-ipo/articleshow/136438222.cms
 2026-12-03,minority stake,Global investment firm KKR gets CCI nod,M&A / Control Deals,,India,,,,Announced,,,,https://economictimes.indiatimes.com/industry/media/entertainment/global-investment-firm-kkr-gets-cci-nod-to-acquire-minority-stake-in-bookmyshow/articleshow/136414626.cms
 2026-12-03,,,VC / Startup Funding,,,$35 million,,,Announced,,,,https://www.thehindubusinessline.com/economy/agri-business/agrifood-platform-farmart-raises-35-million-in-series-c-funding/article71772753.ece
 2026-12-04,,,IPO & Block Deals,,,$1 billion,,,Announced,,,,https://www.livemint.com/companies/news/anthropics-blockbuster-ipo-delivers-tax-jackpot-1-billion-for-california-60-million-for-new-york-city-11796354932157.html
@@ -399,3 +397,5 @@ date,company,investor,deal_type,sector,geography,deal_value,stake,valuation,stag
 2027-01-01,,,IPO & Block Deals,,India,₹444 crore,,,Rumor,,,,https://www.livemint.com/companies/zepto-raises-444-crore-from-existing-backers-in-pre-ipo-round-listing-remains-elusive-11798778770354.html
 2027-01-01,,,IPO & Block Deals,,India,₹444 crore,,,Announced,,,,https://www.thehindubusinessline.com/markets/stock-markets/zepto-raises-444-crore-in-pre-ipo-placement-ahead-of-ipo/article71879952.ece
 2027-01-01,,,IPO & Block Deals,,India,₹600,,,Announced,,,,https://www.thehindubusinessline.com/markets/stock-markets/chartered-speed-files-for-600-crore-ipo/article71880082.ece
+2027-01-01,,,IPO & Block Deals,,India,₹444 Cr,,,Announced,,,,https://inc42.com/buzz/zepto-raises-%e2%82%b9444-cr-in-glade-brook-led-pre-ipo-placement/
+2027-01-02,,TotalEnergies inks pact,PE & Growth Equity,Energy / power,India,"Rs 1,550 cr",,,Announced,,,,https://economictimes.indiatimes.com/industry/renewables/totalenergies-inks-pact-to-invest-rs-1550-cr-more-in-adani-green-energy-jv/articleshow/137232744.cms
