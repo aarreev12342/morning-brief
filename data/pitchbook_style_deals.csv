@@ -1,7 +1,4 @@
 date,company,investor,deal_type,sector,geography,deal_value,stake,valuation,stage,use_of_proceeds,strategic_rationale,exit_route,source_url
-2026-12-03,minority stake,Global investment firm KKR gets CCI nod,M&A / Control Deals,,India,,,,Announced,,,,https://economictimes.indiatimes.com/industry/media/entertainment/global-investment-firm-kkr-gets-cci-nod-to-acquire-minority-stake-in-bookmyshow/articleshow/136414626.cms
-2026-12-03,,,VC / Startup Funding,,,$35 million,,,Announced,,,,https://www.thehindubusinessline.com/economy/agri-business/agrifood-platform-farmart-raises-35-million-in-series-c-funding/article71772753.ece
-2026-12-04,,,IPO & Block Deals,,,$1 billion,,,Announced,,,,https://www.livemint.com/companies/news/anthropics-blockbuster-ipo-delivers-tax-jackpot-1-billion-for-california-60-million-for-new-york-city-11796354932157.html
 2026-12-04,,,IPO & Block Deals,NBFC / financial services,India,₹333,,,IPO Open,,,,https://www.thehindubusinessline.com/markets/stock-markets/veritas-finance-ipo-to-open-on-dec-9-price-band-fixed-at-333-351/article71775816.ece
 2026-12-04,,,PE & Growth Equity,NBFC / financial services,,rs,,,Announced,,,,https://economictimes.indiatimes.com/markets/stocks/news/fiis-pare-stakes-in-19-midcap-stocks-for-4-straight-quarters-shares-crash-up-to-52-in-a-year/slideshow/136441655.cms
 2026-12-04,SC appeals,,PE & Growth Equity,,,,,,Announced,,,,https://economictimes.indiatimes.com/news/india/bilkis-bano-moves-sc-to-be-heard-in-appeals-of-two-convicts-granted-bail/articleshow/136441353.cms
@@ -399,3 +396,6 @@ date,company,investor,deal_type,sector,geography,deal_value,stake,valuation,stag
 2027-01-01,,,IPO & Block Deals,,India,₹600,,,Announced,,,,https://www.thehindubusinessline.com/markets/stock-markets/chartered-speed-files-for-600-crore-ipo/article71880082.ece
 2027-01-01,,,IPO & Block Deals,,India,₹444 Cr,,,Announced,,,,https://inc42.com/buzz/zepto-raises-%e2%82%b9444-cr-in-glade-brook-led-pre-ipo-placement/
 2027-01-02,,TotalEnergies inks pact,PE & Growth Equity,Energy / power,India,"Rs 1,550 cr",,,Announced,,,,https://economictimes.indiatimes.com/industry/renewables/totalenergies-inks-pact-to-invest-rs-1550-cr-more-in-adani-green-energy-jv/articleshow/137232744.cms
+2027-01-02,,,M&A / Control Deals,Industrials / infra,,,,,Announced,,,,https://www.livemint.com/companies/merger-news-acc-ambuja-cements-amalgamation-becomes-effective-check-share-swap-ratio-record-date-11798865708540.html
+2027-01-02,,,IPO & Block Deals,,India,"₹1,000 crore",,,Announced,,,,https://www.livemint.com/companies/mumbai-brothers-eye-1-000-crore-revenue-ipo-by-expanding-their-fashion-business-that-has-stayed-profitable-every-year-11798859103169.html
+2027-01-02,,,M&A / Control Deals,Industrials / infra,India,,,,Announced,,,,https://www.livemint.com/companies/news/adani-ambuja-acc-cement-holcim-consolidation-ultratech-11798801644229.html
