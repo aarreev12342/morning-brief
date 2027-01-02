@@ -1,7 +1,4 @@
 date,company,investor,deal_type,sector,geography,deal_value,stake,valuation,stage,use_of_proceeds,strategic_rationale,exit_route,source_url
-2026-12-04,,,IPO & Block Deals,NBFC / financial services,India,₹333,,,IPO Open,,,,https://www.thehindubusinessline.com/markets/stock-markets/veritas-finance-ipo-to-open-on-dec-9-price-band-fixed-at-333-351/article71775816.ece
-2026-12-04,,,PE & Growth Equity,NBFC / financial services,,rs,,,Announced,,,,https://economictimes.indiatimes.com/markets/stocks/news/fiis-pare-stakes-in-19-midcap-stocks-for-4-straight-quarters-shares-crash-up-to-52-in-a-year/slideshow/136441655.cms
-2026-12-04,SC appeals,,PE & Growth Equity,,,,,,Announced,,,,https://economictimes.indiatimes.com/news/india/bilkis-bano-moves-sc-to-be-heard-in-appeals-of-two-convicts-granted-bail/articleshow/136441353.cms
 2026-12-04,,,IPO & Block Deals,NBFC / financial services,,$3.1 billion,,,Rumor,,,,https://economictimes.indiatimes.com/markets/stocks/news/goldman-sachs-jpmorgan-and-other-wall-street-banks-see-more-upside-in-jio-platforms-after-its-bumper-ipo/articleshow/136442012.cms
 2026-12-04,,,IPO & Block Deals,,,$12.7 billion,,,Rumor,,,,https://economictimes.indiatimes.com/markets/us-stocks/news/anthropics-post-ipo-comeback-7-things-to-know-about-the-stock-rally/slideshow/136441902.cms
 2026-12-04,,,IPO & Block Deals,NBFC / financial services,India,₹123,,,Rumor,,,,https://inc42.com/buzz/incred-sets-%e2%82%b9123-%e2%82%b9130-ipo-price-band-eyes-1-bn-valuation/
@@ -399,3 +396,6 @@ date,company,investor,deal_type,sector,geography,deal_value,stake,valuation,stag
 2027-01-02,,,M&A / Control Deals,Industrials / infra,,,,,Announced,,,,https://www.livemint.com/companies/merger-news-acc-ambuja-cements-amalgamation-becomes-effective-check-share-swap-ratio-record-date-11798865708540.html
 2027-01-02,,,IPO & Block Deals,,India,"₹1,000 crore",,,Announced,,,,https://www.livemint.com/companies/mumbai-brothers-eye-1-000-crore-revenue-ipo-by-expanding-their-fashion-business-that-has-stayed-profitable-every-year-11798859103169.html
 2027-01-02,,,M&A / Control Deals,Industrials / infra,India,,,,Announced,,,,https://www.livemint.com/companies/news/adani-ambuja-acc-cement-holcim-consolidation-ultratech-11798801644229.html
+2027-01-02,,,IPO & Block Deals,,India,₹444 cr,,,Announced,,,,https://www.livemint.com/market/ipo/zeptos-pre-ipo-fundraising-begins-quick-commerce-startup-raises-rs-444-cr-from-10-investors-who-are-they-full-list-11798878688909.html
+2027-01-02,,,IPO & Block Deals,,India,,,,Announced,,,,https://www.livemint.com/market/stock-market-news/nse-q3-results-2027-date-board-meeting-schedule-announced-will-shareholders-get-first-dividend-after-ipo-11798872344692.html
+2027-01-02,Zara through Trent? Check shareholding pattern,,PE & Growth Equity,Consumer / retail,India,,,,Announced,,,,https://www.livemint.com/companies/do-you-know-tata-group-owns-a-stake-in-zara-through-trent-check-shareholding-pattern-11798884872592.html
